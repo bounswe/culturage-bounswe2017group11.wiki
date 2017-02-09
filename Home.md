@@ -3,7 +3,7 @@
 ## Group Members
 * Fatma Hilal Benzer
 * Nihal Ezgi Yücetürk
-* [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/riza-ozcelik)
+* [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/Rıza-Özçelik)
 * Fatih Aşağıdağ
 * Mustafa Enes Çakır
 * Giray Naim Eryılmaz
