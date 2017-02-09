@@ -8,6 +8,6 @@
 * Mustafa Enes Çakır
 * Giray Naim Eryılmaz
 * Halil Kalkan
-* Abdüllatif Köksal
+* Abdullatif Köksal
 * Barın Özmen
 * Anıl Seyrek
