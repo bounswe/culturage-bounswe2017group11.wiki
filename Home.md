@@ -10,4 +10,4 @@
 * Halil Kalkan
 * Abdullatif Köksal
 * Barın Özmen
-* Anıl Seyrek
+* [Anıl Seyrek](https://github.com/bounswe/bounswe2017group11/wiki/Anıl-Seyrek)
