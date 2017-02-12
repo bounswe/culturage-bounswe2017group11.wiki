@@ -1,4 +1,5 @@
-Hello people, i'm Giray 3rd grader computer engineering student.
+Hello people, i'm Giray 3rd grader computer engineering student.  
+
 Although there are a bunch of different parts of CMPE that i like, the thing that i enjoy the most is working on algorithms that hopefully will solve some real life problems.
 Also i am into all kinds of personal development.
 
