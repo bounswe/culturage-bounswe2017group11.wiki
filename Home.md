@@ -6,7 +6,7 @@
 * [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/Rıza-Özçelik)
 * Fatih Aşağıdağ
 * Mustafa Enes Çakır
-* Giray Naim Eryılmaz
+* [Giray Naim Eryılmaz](https://github.com/bounswe/bounswe2017group11/wiki/Giray-Naim-Eryılmaz) 
 * Halil Kalkan
 * Abdullatif Köksal
 * Barın Özmen
