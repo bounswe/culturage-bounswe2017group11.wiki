@@ -9,5 +9,5 @@
 * [Giray Naim Eryılmaz](https://github.com/bounswe/bounswe2017group11/wiki/Giray-Naim-Eryılmaz) 
 * Halil Kalkan
 * Abdullatif Köksal
-* Barın Özmen(https://github.com/bounswe/bounswe2017group11/wiki/Bar%C4%B1n-%C3%96zmen)
+* [Barın Özmen](https://github.com/bounswe/bounswe2017group11/wiki/Bar%C4%B1n-%C3%96zmen)
 * [Anıl Seyrek](https://github.com/bounswe/bounswe2017group11/wiki/Anıl-Seyrek)
