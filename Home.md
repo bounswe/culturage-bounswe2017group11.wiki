@@ -2,7 +2,7 @@
 
 ## Group Members
 * [Hilal Benzer] (https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
-* Nihal Ezgi Yücetürk
+* [Nihal Ezgi Yücetürk] (https://github.com/bounswe/bounswe2017group11/wiki/Nihal-Ezgi-YUCETURK)
 * [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/Rıza-Özçelik)
 * Fatih Aşağıdağ
 * Mustafa Enes Çakır
