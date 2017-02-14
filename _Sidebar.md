@@ -1,2 +1,20 @@
-**Cmpe 352 Meeting Notes**
+## Home
+* [Home] (https://github.com/bounswe/bounswe2017group11/wiki/)
+
+## API Research (TensorFlow)
+* [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
+
+## CmpE352 Meeting Notes
 * [Meeting 1 - 08/02/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-1)
+
+## Group Members
+* [Hilal Benzer] (https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
+* [Nihal Ezgi Yücetürk] (https://github.com/bounswe/bounswe2017group11/wiki/Nihal-Ezgi-YUCETURK)
+* [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/Rıza-Özçelik)
+* [Fatih Aşağıdağ](https://github.com/bounswe/bounswe2017group11/wiki/Fatih-A%C5%9Fa%C4%9F%C4%B1da%C4%9F)
+* [Mustafa Enes Çakır](https://github.com/bounswe/bounswe2017group11/wiki/Mustafa-Enes-%C3%87AKIR)
+* [Giray Naim Eryılmaz](https://github.com/bounswe/bounswe2017group11/wiki/Giray-Naim-Eryılmaz) 
+* [Halil Kalkan](https://github.com/halilkalkan)
+* [Abdullatif Köksal](https://github.com/bounswe/bounswe2017group11/wiki/Abdullatif-Koksal)
+* [Barın Özmen](https://github.com/bounswe/bounswe2017group11/wiki/Bar%C4%B1n-%C3%96zmen)
+* [Anıl Seyrek](https://github.com/bounswe/bounswe2017group11/wiki/Anıl-Seyrek)
