@@ -1,8 +1,8 @@
 #Location
 Computer Engineering Lounge
 
-#Time
-17:00 pm - 18:00 pm
+#Date&Time
+08/02/2017, 17:00 pm - 18:00 pm
 
 #Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
