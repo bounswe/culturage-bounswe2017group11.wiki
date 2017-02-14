@@ -4,7 +4,7 @@
 * [Hilal Benzer] (https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
 * [Nihal Ezgi Yücetürk] (https://github.com/bounswe/bounswe2017group11/wiki/Nihal-Ezgi-YUCETURK)
 * [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/Rıza-Özçelik)
-* Fatih Aşağıdağ
+* [Fatih Aşağıdağ](https://github.com/bounswe/bounswe2017group11/wiki/Fatih-A%C5%9Fa%C4%9F%C4%B1da%C4%9F)
 * [Mustafa Enes Çakır](https://github.com/bounswe/bounswe2017group11/wiki/Mustafa-Enes-%C3%87AKIR)
 * [Giray Naim Eryılmaz](https://github.com/bounswe/bounswe2017group11/wiki/Giray-Naim-Eryılmaz) 
 * [Halil Kalkan](https://github.com/halilkalkan)
