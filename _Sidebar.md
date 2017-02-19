@@ -4,6 +4,7 @@
 ## Project Planning
 * Communication Plan
 * Requirements
+
 ## Assignments
 * [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
 
