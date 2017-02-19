@@ -3,7 +3,7 @@
 
 ## Project Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group11/wiki/Communication-Plan)
-* Requirements
+* Requirements (https://github.com/bounswe/bounswe2017group11/wiki/Requirements)
 
 ## Assignments
 * [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
