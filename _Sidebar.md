@@ -2,7 +2,7 @@
 * [Home] (https://github.com/bounswe/bounswe2017group11/wiki/)
 
 ## Project Planning
-* Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2017group11/wiki/Communication-Plan)
 * Requirements
 
 ## Assignments
