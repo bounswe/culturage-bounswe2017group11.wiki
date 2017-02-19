@@ -41,7 +41,6 @@
 
         11.4. with links  
 
-                11.4.1 links shall support semantic resources.  
 12. Application should use crowd-sourced information.  
 
 13. Application should provide:  
@@ -53,11 +52,17 @@
         13.3. advanced search    
 
 14. W3C Web Annotation Data Model should be used. (Is it req or something to consider in construction step?)  
-        14.1. Annotations should be stored over LDP.  
-        14.2. Annotations should be retrieved over LDP.  
-        14.3. Storing & retrieving should be done by an API that compliant with standards.  
-        14.4. Annotations should be tested to assure validity. (TODO?)  
-        14.5. Special requirements for LDP. (There are some but don't know what kind of???)
-15. 
+  
+        14.1. Annotations should be stored over LDP.    
+
+        14.2. Annotations should be retrieved over LDP.    
+
+        14.3. Storing & retrieving should be done by an API that compliant with standards.    
+
+        14.4. Annotations should be tested to assure validity. (TODO?)    
+
+        14.5. Special requirements for LDP. (There are some but don't know what kind of???)  
+
+15. Web browser plugin (Firefox) should be provided to be able to enable users to create and visualize annotations. 
 
 
