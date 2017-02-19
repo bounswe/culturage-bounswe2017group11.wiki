@@ -1,7 +1,7 @@
 ## Home
 * [Home] (https://github.com/bounswe/bounswe2017group11/wiki/)
 
-## API Research (TensorFlow)
+## Assignments
 * [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
 
 ## CmpE352 Meeting Notes
