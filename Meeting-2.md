@@ -2,7 +2,7 @@
 Computer Engineering Lounge
 
 #Date&Time
-16/02/2017, 17:00 pm - 17:30 pm
+16/02/2017, 17:00 - 17:30
 
 #Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
