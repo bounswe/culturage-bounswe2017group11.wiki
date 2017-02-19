@@ -27,7 +27,7 @@ Computer Engineering Lounge
 * Communication channels are determined.
 
 #To-Do
-* The requirements wiki will be created and contiributed by everyone. (Due: 20/02/2017, 23:59 am)
-* Meeting notes will be posted to github as a wiki page by Rıza. (Due: 19/02/2017, 23:59 am)
-* Communication notes will be posted to github as a wiki page by Rıza. (Due: 19/02/2017, 23:59 am)
+* The requirements wiki will be created and contiributed by everyone. (Due: 20/02/2017, 23:59)
+* Meeting notes will be posted to github as a wiki page by Rıza. (Due: 19/02/2017, 23:59)
+* Communication notes will be posted to github as a wiki page by Rıza. (Due: 19/02/2017, 23:59)
 
