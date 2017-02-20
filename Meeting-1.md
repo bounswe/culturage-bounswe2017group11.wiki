@@ -10,7 +10,7 @@ Computer Engineering Lounge
 * [Barın Özmen](https://github.com/ozmenbrn)
 * [Abdüllatif Köksal](https://github.com/akoksal)
 * [Rıza Özçelik](https://github.com/rizaozcelik)
-* [Mustafa Ener Çakır](https://github.com/EnesCakir)
+* [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Anıl Seyrek](https://github.com/anilseyrek)
 * [Ezgi Yücetürk](https://github.com/otugen)
 
