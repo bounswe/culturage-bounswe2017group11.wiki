@@ -10,7 +10,7 @@
      1. Search
      2. View
   * Admin/Moderator
-     1. User permission as stated above
+     1. User permissions as stated above
      2. Delete heritage items and annotations
      3. Lock annotations
   * Heritage Items
@@ -33,9 +33,9 @@
      2. Recommendation
      3. Advanced Search
      4. User Activities
-     5. Storing & Retrieving
+     5. Store & Retrieve
   * Server/Back-end
-     1. Storing & Retrieving by API
+     1. Store & Retrieve by API
   * Plugin(Firefox)
      1. Search
      2. User Activities stated in registered user section
