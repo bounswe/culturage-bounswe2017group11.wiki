@@ -1,6 +1,10 @@
-During project development, channels below will be used for communication;
-* **Whatsapp**: Will be the main channel and the base of the communcation, since it is widely used, real-time, easy to use.
-* **GitHub**: Will be used via its issue system due to the fact that it enables keeping track of project development easily.
-* **Weekly Meetings**: Will take place every Thursday. Though it is difficult to achieve complete participation, face to face communication is the best way to enhance the group harmony, resolve problems and decide on things.
-* **Skype**: Will be used especially for the cases where face to face communication is desired but not possible.
-* **Telephone Calls**: Will be used in emergency situations where to contact is very important.
+Communication plan is below.
+
+
+| Audience   | Reasons to Use | Channel  | Place | Frequency |
+| -----------|:--------------:| --------:| ------| ----------| 
+| All members| Real time communication, easy to use, very common | **Whatsapp** | -- | Where needed |
+| All members| Best way to communicate, resolve problems, decide on things|   **Weekly Meetings** | Student Lounge| Every Thursday|
+| All members| Keeping track of project development| **GitHub** | -- | In every development |
+| All members| Online face to face communication | **Skype** | -- | Where face to face communication is desired, but not possible |
+| All members| Speed | **Telephone calls** | -- | Where immediate contact is important|
