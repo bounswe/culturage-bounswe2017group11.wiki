@@ -22,7 +22,7 @@
         * Video
      3. Annotation
         * Meta Info
-        * Version-Eloboration
+        * Version-Elaboration
         * Geographical References
         * Question/Answer Section
         * isLocked
