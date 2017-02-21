@@ -19,7 +19,7 @@
 * [Fatih Aşağıdağ](https://github.com/bounswe/bounswe2017group11/wiki/Fatih-A%C5%9Fa%C4%9F%C4%B1da%C4%9F)
 * [Mustafa Enes Çakır](https://github.com/bounswe/bounswe2017group11/wiki/Mustafa-Enes-%C3%87AKIR)
 * [Giray Naim Eryılmaz](https://github.com/bounswe/bounswe2017group11/wiki/Giray-Naim-Eryılmaz) 
-* [Halil Kalkan](https://github.com/halilkalkan)
+* [Halil Kalkan](https://github.com/bounswe/bounswe2017group11/wiki/Halil-Kalkan)
 * [Abdullatif Köksal](https://github.com/bounswe/bounswe2017group11/wiki/Abdullatif-Koksal)
 * [Barın Özmen](https://github.com/bounswe/bounswe2017group11/wiki/Bar%C4%B1n-%C3%96zmen)
 * [Anıl Seyrek](https://github.com/bounswe/bounswe2017group11/wiki/Anıl-Seyrek)
