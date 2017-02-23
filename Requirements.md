@@ -20,39 +20,32 @@
      * 1.1.2.8 Registered users shall be able to search and view the heritage items.
      * 1.1.2.9 Registered users shall be able to share the heritage items and give reference to them.     
      * 1.1.2.10 Registered users shall be able to add annotations to the heritage items.  
+     * 1.1.2.11 Registered users shall be able to enable or disable discussion forum option. 
    
    * 1.1.3 Admins and Moderators
      * 1.1.3.1 Admins/Moderators shall be able to manage user permissions. 
      * 1.1.3.2 Admins/Moderators shall be able to review and manage heritage items and annotations if needed. 
-       * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
-       * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
-       * 1.1.3.2.3 Admins/Moderators shall be able to lock the heritage items and annotations.      
+        * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
+        * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
+        * 1.1.3.2.3 Admins/Moderators shall be able to lock the heritage items and annotations.      
  
        
    * 1.2 System Requirements 
      * 1.2.1 Heritage Items
        * 1.2.1.1 Heritage Items Mandatory Requirements
          * 1.2.1.1.1 Title which is the name of the item
-         * 1.2.1.1.2 Description which gives brief information about the item
-         * 1.2.1.1.3 Meta data which has at least 1, at most 10 semantic tags
-         * 1.2.1.1.1 Title
-         * 1.2.1.1.1 Title
-         * 1.2.1.1.1 Title
-
-  * **1.4.Heritage Items should have**
-     1. Description
-     2. Media which support
-        * Text
-        * Image
-        * Audio
-        * Video
-     3. Annotation should support different format
-        * Meta Info
-        * Version-Elaboration
-        * Geographical References
-        * Question/Answer Section
-        * isLocked
-        * Rating
+         * 1.2.1.1.2 Annotation which can be text or tags
+         * 1.2.1.1.3 Media item which can be one of the followings:
+           * 1.2.1.1.3.1 Text
+           * 1.2.1.1.3.2 Image
+           * 1.2.1.1.3.3 Audio
+           * 1.2.1.1.3.4 Video
+         * 1.2.1.1.4 Discussion forum which can be used for both comments and question/answers 
+       * 1.2.1.2 Heritage Items Non-mandatory Requirements
+         * 1.2.1.2.1 Description which gives brief information about the item
+         * 1.2.1.2.2 Meta data which has at least 1, at most 10 semantic tags
+         * 1.2.1.2.3 Geographical references which state location information about the item
+         * 1.2.1.2.4 Rating/Ranking information collected from the application analytics
 
 ## **2. Technical Requirements**
   * 2.1 Properties
@@ -68,6 +61,7 @@
       * 2.1.2.2 Application shall recommend other heritage items based on user's location.
       * 2.1.2.3 Application shall recommend other heritage items based on the heritage items user has added before.
       * 2.1.2.4 Application shall recommend other heritage items based on user's specified interests areas.
+    * 2.1.3 Users shall be able to see the last contributor and information. 
   * 2.2 Reliability
       * 2.2.1 System shall backup the database everyday to another computer in less congested hours.
   * 2.3 Accessibility
