@@ -60,9 +60,9 @@
       * 2.1.1.1 Application shall support searching heritage items with their names.
       * 2.1.1.2 Application shall support searching heritage items with their annotations.
       * 2.1.1.3 Application shall support searching heritage items with their creation dates.
-      * 2.1.1.3 Application shall support searching heritage items with hashtags.
-      * 2.1.1.3 Application shall support searching heritage items with their context.
-      * 2.1.1.3 Application shall support searching heritage items with their description.
+      * 2.1.1.4 Application shall support searching heritage items with hashtags.
+      * 2.1.1.5 Application shall support searching heritage items with their context.
+      * 2.1.1.6 Application shall support searching heritage items with their description.
     * 2.1.2 Recommendation
       * 2.1.2.1 Application shall recommend other heritage items related to past searches of registered users.
       * 2.1.2.2 Application shall recommend other heritage items based on user's location.
@@ -73,23 +73,9 @@
   * 2.3 Accessibility
       * 2.3.1 System shall be up all the time. 
       * 2.3.2 Pages shall be able to be loaded in less than 1 second. Even where there is system update, the loading of the page shall take less than 2 seconds.
-    
   * 2.4 Privacy
       * 2.4.1 User's location information shall not be shared with third parties.
   * 2.5 Security
       * 2.5.1 The user's passwords shall be at least 8 characters and contain at least one number and one letter.
       * 2.5.2 The passwords shall be encrypted using MD5 protocol.
       * 2.5.3 The system shall be able to detect robots trying to reach the website and prompts a captcha in that case.
-
-### **2. Technical Requirements**
-  * **2.1.Application should support**
-     1. Search
-     2. Recommendation
-     3. Advanced Search
-     4. User Activities
-     5. Store & Retrieve
-  * **2.2.Server/Back-end should handle**
-     1. Store & Retrieve by API
-  * **2.3.Plugin(Firefox) should handle**
-     1. Search
-     2. User Activities stated in registered user section
