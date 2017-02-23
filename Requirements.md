@@ -54,6 +54,33 @@
         * isLocked
         * Rating
 
+## **2. Technical Requirements**
+  * 2.1 Properties
+    * 2.1.1 Search
+      * 2.1.1.1 Application shall support searching heritage items with their names.
+      * 2.1.1.2 Application shall support searching heritage items with their annotations.
+      * 2.1.1.3 Application shall support searching heritage items with their creation dates.
+      * 2.1.1.3 Application shall support searching heritage items with hashtags.
+      * 2.1.1.3 Application shall support searching heritage items with their context.
+      * 2.1.1.3 Application shall support searching heritage items with their description.
+    * 2.1.2 Recommendation
+      * 2.1.2.1 Application shall recommend other heritage items related to past searches of registered users.
+      * 2.1.2.2 Application shall recommend other heritage items based on user's location.
+      * 2.1.2.3 Application shall recommend other heritage items based on the heritage items user has added before.
+      * 2.1.2.4 Application shall recommend other heritage items based on user's specified interests areas.
+  * 2.2 Reliability
+      * 2.2.1 System shall backup the database everyday to another computer in less congested hours.
+  * 2.3 Accessibility
+      * 2.3.1 System shall be up all the time. 
+      * 2.3.2 Pages shall be able to be loaded in less than 1 second. Even where there is system update, the loading of the page shall take less than 2 seconds.
+    
+  * 2.4 Privacy
+      * 2.4.1 User's location information shall not be shared with third parties.
+  * 2.5 Security
+      * 2.5.1 The user's passwords shall be at least 8 characters and contain at least one number and one letter.
+      * 2.5.2 The passwords shall be encrypted using MD5 protocol.
+      * 2.5.3 The system shall be able to detect robots trying to reach the website and prompts a captcha in that case.
+
 ### **2. Technical Requirements**
   * **2.1.Application should support**
      1. Search
