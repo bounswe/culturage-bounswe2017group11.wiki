@@ -41,11 +41,11 @@
            * 1.2.1.1.3.3 Audio
            * 1.2.1.1.3.4 Video
          * 1.2.1.1.4 Discussion forum which can be used for both comments and question/answers 
-       * 1.2.1.2 Heritage Items Non-mandatory Requirements
-         * 1.2.1.2.1 Description which gives brief information about the item
-         * 1.2.1.2.2 Meta data which has at least 1, at most 10 semantic tags
-         * 1.2.1.2.3 Geographical references which state location information about the item
-         * 1.2.1.2.4 Rating/Ranking information collected from the application analytics
+        * 1.2.1.2 Heritage Items Non-mandatory Requirements
+          * 1.2.1.2.1 Description which gives brief information about the item
+          * 1.2.1.2.2 Meta data which has at least 1, at most 10 semantic tags
+          * 1.2.1.2.3 Geographical references which state location information about the item
+          * 1.2.1.2.4 Rating/Ranking information collected from the application analytics
 
 ## **2. Technical Requirements**
   * 2.1 Properties
