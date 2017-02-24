@@ -30,17 +30,17 @@
         * 1.1.3.2.3 Admins/Moderators shall be able to lock the heritage items and annotations.      
  
        
-   * 1.2 System Requirements 
-     * 1.2.1 Heritage Items
-       * 1.2.1.1 Heritage Items Mandatory Requirements
-         * 1.2.1.1.1 Title which is the name of the item
-         * 1.2.1.1.2 Annotation which can be text or tags
-         * 1.2.1.1.3 Media item which can be one of the followings:
-           * 1.2.1.1.3.1 Text
-           * 1.2.1.1.3.2 Image
-           * 1.2.1.1.3.3 Audio
-           * 1.2.1.1.3.4 Video
-         * 1.2.1.1.4 Discussion forum which can be used for both comments and question/answers 
+    * 1.2 System Requirements 
+      * 1.2.1 Heritage Items
+        * 1.2.1.1 Heritage Items Mandatory Requirements
+          * 1.2.1.1.1 Title which is the name of the item
+          * 1.2.1.1.2 Annotation which can be text or tags
+          * 1.2.1.1.3 Media item which can be one of the followings:
+            * 1.2.1.1.3.1 Text
+            * 1.2.1.1.3.2 Image
+            * 1.2.1.1.3.3 Audio
+            * 1.2.1.1.3.4 Video
+          * 1.2.1.1.4 Discussion forum which can be used for both comments and question/answers 
         * 1.2.1.2 Heritage Items Non-mandatory Requirements
           * 1.2.1.2.1 Description which gives brief information about the item
           * 1.2.1.2.2 Meta data which has at least 1, at most 10 semantic tags
