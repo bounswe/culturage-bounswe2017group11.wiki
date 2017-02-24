@@ -12,6 +12,7 @@
 * [Meeting 1 - 08/02/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-1)
 * [Meeting 2 - 16/02/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-2)
 * Meeting 3 - 23/02/2018
+
 ## Group Members
 * [Hilal Benzer] (https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
 * [Nihal Ezgi Yücetürk] (https://github.com/bounswe/bounswe2017group11/wiki/Nihal-Ezgi-YUCETURK)
