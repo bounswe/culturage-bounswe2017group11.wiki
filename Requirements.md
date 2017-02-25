@@ -47,7 +47,7 @@
           * 1.2.1.2.3 Geographical references which state location information about the item
           * 1.2.1.2.4 Rating/Ranking information collected from the application analytics
 
-## **2. Technical Requirements**
+## **2.  Non-Functional Requirements**
   * 2.1 Properties
     * 2.1.1 Search
       * 2.1.1.1 Application shall support searching heritage items with their names.
@@ -65,7 +65,7 @@
   * 2.2 Reliability
       * 2.2.1 System shall backup the database everyday to another computer in less congested hours.
   * 2.3 Accessibility
-      * 2.3.1 System shall be up all the time. 
+      * 2.3.1 System shall recover itself in at most 2 hours in case of a crash. 
       * 2.3.2 Pages shall be able to be loaded in less than 1 second. Even where there is system update, the loading of the page shall take less than 2 seconds.
   * 2.4 Privacy
       * 2.4.1 User's location information shall not be shared with third parties.
