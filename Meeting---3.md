@@ -42,3 +42,4 @@ Computer Engineering Attic
 * Search items (Requirement 2.1.1) should be placed under the user requirements 
 * Recommendation requirement 2.1.2 should be placed under the system requirements
 * Advanced search should be added as requirement with its properties (creator, period ... etc) 
+* Glossary part should be added to requirements
