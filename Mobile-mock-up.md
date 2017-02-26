@@ -1,0 +1,1 @@
+![Home Page of a Registered User](http://imgur.com/a/hPqFR)
