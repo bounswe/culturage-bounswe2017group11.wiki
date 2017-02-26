@@ -18,22 +18,26 @@
       * 1.1.1.4.6 Unregistered users shall be able to search heritage items with their description.       
 
    * 1.1.2 Registered Users
-     * 1.1.2.1 Registered users shall login to the system via their registered email address/username and password.    
-     * 1.1.2.2 Registered users shall have a profile page. 
-     * 1.1.2.3 Registered users shall be able to edit their profile page.
-     * 1.1.2.4 Registered users shall be able to reset their password and email.
-     * 1.1.2.5 Registered users shall be able to add a new heritage item.
-     * 1.1.2.6 Registered users shall be able to follow other registered users' discussion and contribution to the items.
-     * 1.1.2.7 Registered users shall be able to rate and verify the heritage items.  
-     * 1.1.2.8 Registered users shall be able to search and view the heritage items.
-     * 1.1.2.9 Registered users shall be able to share the heritage items and give reference to them.     
-     * 1.1.2.10 Registered users shall be able to add annotations to the heritage items.  
-     * 1.1.2.11 Registered users shall be able to enable or disable discussion forum option.   
-     * 1.1.2.12 Registered users shall be able to see the last contributor and information of the heritage item.   
+      * 1.1.2.1 Registered users shall login to the system via their registered email address/username and password.    
+      * 1.1.2.2 Registered users shall have a profile page. 
+      * 1.1.2.3 Registered users shall be able to edit their profile page.
+      * 1.1.2.4 Registered users shall be able to reset their password and email.
+      * 1.1.2.5 Registered users shall be able to add a new heritage item.
+        * 1.1.2.5.1 Registered users shall be able to add text.
+        * 1.1.2.5.2 Registered users shall be able to add image.
+        * 1.1.2.5.3 Registered users shall be able to add audio.
+        * 1.1.2.5.4 Registered users shall be able to add video.
+      * 1.1.2.6 Registered users shall be able to follow other registered users' discussion and contribution to the items.
+      * 1.1.2.7 Registered users shall be able to rate and verify the heritage items.  
+      * 1.1.2.8 Registered users shall be able to search and view the heritage items.
+      * 1.1.2.9 Registered users shall be able to share the heritage items and give reference to them.     
+      * 1.1.2.10 Registered users shall be able to add annotations to the heritage items.  
+      * 1.1.2.11 Registered users shall be able to enable or disable discussion forum option.   
+      * 1.1.2.12 Registered users shall be able to see the last contributor and information of the heritage item.   
 
-   * 1.1.3 Admins and Moderators
-     * 1.1.3.1 Admins/Moderators shall be able to manage user permissions. 
-     * 1.1.3.2 Admins/Moderators shall be able to review and manage heritage items and annotations if needed. 
+    * 1.1.3 Admins and Moderators
+      * 1.1.3.1 Admins/Moderators shall be able to manage user permissions. 
+      * 1.1.3.2 Admins/Moderators shall be able to review and manage heritage items and annotations if needed. 
         * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
         * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
         * 1.1.3.2.3 Admins/Moderators shall be able to lock the heritage items and annotations.      
@@ -44,12 +48,7 @@
         * 1.2.1.1 Heritage Items Mandatory Requirements
           * 1.2.1.1.1 Title which is the name of the item
           * 1.2.1.1.2 Annotation which can be text or tags
-          * 1.2.1.1.3 Media item which can be one of the followings:
-            * 1.2.1.1.3.1 Text
-            * 1.2.1.1.3.2 Image
-            * 1.2.1.1.3.3 Audio
-            * 1.2.1.1.3.4 Video
-          * 1.2.1.1.4 Discussion forum which can be used for both comments and question/answers 
+          * 1.2.1.1.3 Discussion forum which can be used for both comments and question/answers 
         * 1.2.1.2 Heritage Items Non-mandatory Requirements
           * 1.2.1.2.1 Description which gives brief information about the item
           * 1.2.1.2.2 Meta data which has at least 1, at most 10 semantic tags
