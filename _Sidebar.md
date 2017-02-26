@@ -4,6 +4,8 @@
 ## Project Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group11/wiki/Communication-Plan)
 * [Requirements] (https://github.com/bounswe/bounswe2017group11/wiki/Requirements)
+* [Mobile Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Mobile-Mock-up)
+
 
 ## Assignments
 * [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
