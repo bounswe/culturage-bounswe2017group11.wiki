@@ -11,7 +11,7 @@
 
 
 # Upload page
-![upload page](http://imageshack.com/a/img924/1600/TFh8V4.png)
+![upload page](http://i.hizliresim.com/V0gZLn.png)
 
 
 # An example cultural item page
