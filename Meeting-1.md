@@ -8,7 +8,7 @@ Computer Engineering Lounge
 * [Halil Kalkan](https://github.com/halilkalkan)
 * [Giray Eryılmaz](https://github.com/giray104)
 * [Barın Özmen](https://github.com/ozmenbrn)
-* [Abdüllatif Köksal](https://github.com/akoksal)
+* [Abdullatif Köksal](https://github.com/akoksal)
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Anıl Seyrek](https://github.com/anilseyrek)
