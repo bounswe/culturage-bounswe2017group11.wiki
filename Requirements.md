@@ -32,8 +32,14 @@
       * 1.1.2.8 Registered users shall be able to search and view the heritage items.
       * 1.1.2.9 Registered users shall be able to share the heritage items and give reference to them.     
       * 1.1.2.10 Registered users shall be able to add annotations to the heritage items.  
-      * 1.1.2.11 Registered users shall be able to enable or disable discussion forum option.   
-      * 1.1.2.12 Registered users shall be able to see the last contributor and information of the heritage item.   
+      * 1.1.2.11 Registered users shall be able to enable or disable discussion forum option.  
+      * 1.1.2.12 Registered users shall be able to add tag(s) to heritage items.  
+        * 1.1.2.12.1 Registered users shall be able to add more than one tags to an heritage item.  
+        * 1.1.2.12.2 Registered users shall be able to add tags to heritage items through the web site.  
+        * 1.1.2.12.3 Registered users shall be able to add tags to heritage items via the plug-in.  
+        * 1.1.2.12.4 Registered users shall be able to add tags to heritage items through the mobile app.  
+        * 1.1.2.12.2 Registered users shall be able to add tags to heritage items through the web site.
+      * 1.1.2.13 Registered users shall be able to see the last contributor and information of the heritage item.   
 
     * 1.1.3 Admins and Moderators
       * 1.1.3.1 Admins/Moderators shall be able to manage user permissions. 
