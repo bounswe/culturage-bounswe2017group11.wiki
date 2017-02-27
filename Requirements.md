@@ -82,9 +82,9 @@
       * 2.4.3 The system shall be able to detect robots trying to reach the website and prompts a captcha in that case.
 
 # Glossary
-**Unregistered user:** A user which anonymously uses the system with some restrictions.
-**Registered user:** A user which uses the system with his/her account to gain more privilege.
-**Admin/Moderator:** A user has authority on the system.
-**Heritage item:** A story is a text which tells about an event or an entity about a culture.
-**The website :** A website which users use to access to system from a internet browser.
-**The mobile application:** An application which is installed on a mobile devices which users use to access to system.
+* **Unregistered user:** A user which anonymously uses the system with some restrictions.
+* **Registered user:** A user which uses the system with his/her account to gain more privilege.
+* **Admin/Moderator:** A user has authority on the system.
+* **Heritage item:** A story is a text which tells about an event or an entity about a culture.
+* **The website :** A website which users use to access to system from a internet browser.
+* **The mobile application:** An application which is installed on a mobile devices which users use to access to system.
