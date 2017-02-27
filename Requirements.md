@@ -67,6 +67,14 @@
         * 1.2.3.4 Location: User should be able to search heritage items' by region.
         * 1.2.3.5 Tags: User should be able to search heritage items' by their tags.
         * 1.2.3.6 Semantic similarity: User should be able to see results in order to query and post contents similarity.
+      * 1.2.3 Homepage Requirements
+        If user signed up,
+        * 1.2.3.1 Profile area: Users info holds in this area. Username, mini profile photo, and other inforamtions are here.
+        If not,
+        * 1.2.3.1 Signup/login area: Registered user can login in this area, or the unregistered user can signup.
+        * 1.2.3.2 Search Bar: User should be able to search heritage items' by using this toolbar.
+        * 1.2.3.3 Hot topics: User should be able to see newly added and popular heritage items in this area.
+        * 1.2.3.4 Recommended items: User should be able to see heritage items' recommendations. It shows the similar items based on search made by the user.
             
 ## **2.  Non-Functional Requirements**
   * 2.1 Reliability
