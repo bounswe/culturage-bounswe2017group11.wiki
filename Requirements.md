@@ -7,16 +7,9 @@
       * 1.1.1.1.1 Registration form contains mandatory fields which are `username`, `password` and `e-mail address`.
       * 1.1.1.1.2 Registration form contains non-mandatory fields which are `real name`, `birthday` and `location`.
       * 1.1.1.1.3 Registration shall be done via social media accounts authentication as well.
-    * 1.1.1.2 Unregistered users shall be able to search and view the heritage items.
+    * 1.1.1.2 Unregistered users shall be able to search and view the heritage items.    
     * 1.1.1.3 Unregistered users shall be able to share the heritage items and give reference to them.
-    * 1.1.1.4 Unregistered users shall be able to search heritage items.
-      * 1.1.1.4.1 Unregistered users shall be able to search heritage items with their names.  
-      * 1.1.1.4.2 Unregistered users shall be able to search heritage items with their annotations.  
-      * 1.1.1.4.3 Unregistered users shall be able to search heritage items with their creation dates.  
-      * 1.1.1.4.4 Unregistered users shall be able to search heritage items with tags.  
-      * 1.1.1.4.5 Unregistered users shall be able to search heritage items with their context.  
-      * 1.1.1.4.6 Unregistered users shall be able to search heritage items with their description.       
-
+        
    * 1.1.2 Registered Users
       * 1.1.2.1 Registered users shall login to the system via their registered email address/username and password.    
       * 1.1.2.2 Registered users shall have a profile page. 
@@ -47,8 +40,30 @@
         * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
         * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
         * 1.1.3.2.3 Admins/Moderators shall be able to lock the heritage items and annotations.      
- 
        
+    * 1.1.4 Search Requirements
+      * 1.1.4.1 Users shall be able to search heritage items with their names.  
+      * 1.1.4.2 Users shall be able to search heritage items with their annotations.  
+      * 1.1.4.3 Users shall be able to search heritage items with their creation dates.  
+      * 1.1.4.4 Users shall be able to search heritage items with tags.  
+      * 1.1.4.5 Users shall be able to search heritage items with their context.  
+      * 1.1.4.6 Users shall be able to search heritage items with their description.
+      * 1.1.4.7 Users shall be able to search heritage items with their creators' usernames. 
+      * 1.1.4.8 Users shall be able to search heritage items with their real historical date.
+      * 1.1.4.9 Users shall be able to search heritage items with their location.
+      * 1.1.4.10 Users shall be able to see results in order to query and post contents similarity if they are signed up.
+
+    * 1.1.5 Homepage Requirements
+      
+      If user is signed up,
+        * 1.1.5.1 Profile area: Users info holds in this area. Username, mini profile photo, and other informations are here.
+        
+      If not,
+        * 1.1.5.1 Signup/login area: Registered user shall be able to login in this area, or the unregistered user shall be able to signup.
+        * 1.1.5.2 Search Bar: User should be able to search heritage items' by using this toolbar.
+        * 1.1.5.3 Hot topics: User should be able to see newly added and popular heritage items in this area.
+        * 1.1.5.4 Recommended items: User should be able to see heritage items' recommendations. It shows the similar items based on search made by the user.
+
     * 1.2 System Requirements 
       * 1.2.1 Heritage Items
         * 1.2.1.1 Heritage Items Mandatory Requirements
@@ -64,22 +79,7 @@
         * 1.2.2.1 Recommendations of other heritage items shall be done related to past searches of registered users.
         * 1.2.2.2 Recommendations of other heritage items shall be done based on user's location.
         * 1.2.2.3 Recommendations of other heritage items shall be done based on the heritage items user has added before.
-        * 1.2.2.4 Recommendations of other heritage items shall be done based on user's specified interests areas.
-      * 1.2.3 Search Requirements
-        * 1.2.3.1 Username: User should be able to search heritage items in order to creators' usernames.
-        * 1.2.3.2 Post: User should be able to search heritage items' contents.
-        * 1.2.3.3 Date: User should be able to search heritage items' by the date of sending the post on the website or their real historical date.
-        * 1.2.3.4 Location: User should be able to search heritage items' by region.
-        * 1.2.3.5 Tags: User should be able to search heritage items' by their tags.
-        * 1.2.3.6 Semantic similarity: User should be able to see results in order to query and post contents similarity.
-      * 1.2.4 Homepage Requirements
-        If user signed up,
-        * 1.2.4.1 Profile area: Users info holds in this area. Username, mini profile photo, and other informations are here.
-        If not,
-        * 1.2.4.1 Signup/login area: Registered user shall be able to login in this area, or the unregistered user shall be able to signup.
-        * 1.2.4.2 Search Bar: User should be able to search heritage items' by using this toolbar.
-        * 1.2.4.3 Hot topics: User should be able to see newly added and popular heritage items in this area.
-        * 1.2.4.4 Recommended items: User should be able to see heritage items' recommendations. It shows the similar items based on search made by the user.
+        * 1.2.2.4 Recommendations of other heritage items shall be done based on user's specified interests areas.        
             
 ## **2.  Non-Functional Requirements**
   * 2.1 Reliability
