@@ -5,6 +5,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2017group11/wiki/Communication-Plan)
 * [Requirements] (https://github.com/bounswe/bounswe2017group11/wiki/Requirements)
 * [Mobile Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Mobile-Mock-up)
+* [Web Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Web-Mockup)
 
 
 ## Assignments
