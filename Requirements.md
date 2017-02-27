@@ -37,8 +37,7 @@
 
     * 1.1.3 Admins and Moderators
       * 1.1.3.1 Admins/Moderators shall be able to manage user permissions. 
-        * 1.1.3.1.1 Admins/Moderators shall be able to ban registered users when they fail to obey rules.
-        * 1.1.3.1.2 Admins/Moderators shall be able to give admin/moderator permissions to registered users.(Registered user can be admin/moderator.)
+        * 1.1.3.1.1 Admins/Moderators shall be able to give admin/moderator permissions to registered users.(Registered user can be admin/moderator.)
       * 1.1.3.2 Admins/Moderators shall be able to review and manage heritage items and annotations if needed. 
         * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
         * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
