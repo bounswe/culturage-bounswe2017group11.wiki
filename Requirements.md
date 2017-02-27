@@ -37,6 +37,8 @@
 
     * 1.1.3 Admins and Moderators
       * 1.1.3.1 Admins/Moderators shall be able to manage user permissions. 
+        * 1.1.3.1.1 Admins/Moderators shall be able to ban registered users when they fail to obey rules.
+        * 1.1.3.1.2 Admins/Moderators shall be able to give admin/moderator permissions to registered users.(Registered user can be admin/moderator.)
       * 1.1.3.2 Admins/Moderators shall be able to review and manage heritage items and annotations if needed. 
         * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
         * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
@@ -55,14 +57,21 @@
           * 1.2.1.2.3 Geographical references which state location information about the item
           * 1.2.1.2.4 Rating/Ranking information collected from the application analytics  
       * 1.2.2 Recommendation
-        * 1.1.2.1 Recommendations of other heritage items shall be done related to past searches of registered users.
-        * 1.1.2.2 Recommendations of other heritage items shall be done based on user's location.
-        * 1.1.2.3 Recommendations of other heritage items shall be done based on the heritage items user has added before.
-        * 1.1.2.4 Recommendations of other heritage items shall be done based on user's specified interests areas.
-
+        * 1.2.2.1 Recommendations of other heritage items shall be done related to past searches of registered users.
+        * 1.2.2.2 Recommendations of other heritage items shall be done based on user's location.
+        * 1.2.2.3 Recommendations of other heritage items shall be done based on the heritage items user has added before.
+        * 1.2.2.4 Recommendations of other heritage items shall be done based on user's specified interests areas.
+      * 1.2.3 Search Requirements
+        * 1.2.3.1 Username: User should be able to search heritage items in order to creators' usernames.
+        * 1.2.3.2 Post: User should be able to search heritage items' contents.
+        * 1.2.3.3 Date: User should be able to search heritage items' by the date of sending the post on the website or their real historical date.
+        * 1.2.3.4 Location: User should be able to search heritage items' by region.
+        * 1.2.3.5 Tags: User should be able to search heritage items' by their tags.
+        * 1.2.3.6 Semantic similarity: User should be able to see results in order to query and post contents similarity.
+            
 ## **2.  Non-Functional Requirements**
   * 2.1 Reliability
-      * 2.1.1 System shall backup the database everyday to another computer in less congested hours.
+      * 2.1.1 System shall backup the database every day to another computer in less congested hours.
   * 2.2 Accessibility
       * 2.2.1 System shall recover itself in at most 2 hours in case of a crash. 
       * 2.2.2 Pages shall be able to be loaded in less than 1 second. Even where there is system update, the loading of the page shall take less than 2 seconds.
