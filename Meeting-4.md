@@ -1,5 +1,5 @@
 #Location
-Computer Engineering Attic
+Computer Engineering Lounge
 
 #Date&Time
 02/03/2017, 17:00 - 18:00
