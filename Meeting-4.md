@@ -18,7 +18,6 @@ Computer Engineering Attic
 * Task tracking and divison on Use Cases
 * Task tracking and division on Use Case Scenarios
 * Task tracking and division on Use Case Diagram
-* Distribute weekly responsibilities
 
 #Actions
 * Use Cases, Use Case Scenarios and Diagram are discussed and distributed among group members.
