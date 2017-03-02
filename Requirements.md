@@ -38,8 +38,7 @@
         * 1.1.3.1.1 Admins/Moderators shall be able to give admin/moderator permissions to registered users.(Registered user shall be able to become admin/moderator with authorization of an admin/moderator.)
       * 1.1.3.2 Admins/Moderators shall be able to review and manage heritage items and annotations if needed. 
         * 1.1.3.2.1 Admins/Moderators shall be able to rate the items' pages.
-        * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations. 
-        * 1.1.3.2.3 Admins/Moderators shall be able to lock the heritage items and annotations.      
+        * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations.     
        
     * 1.1.4 Search Requirements
       * 1.1.4.1 Users shall be able to search heritage items with their names.  
