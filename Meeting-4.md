@@ -15,6 +15,7 @@ Computer Engineering Attic
 * [Abdullatif Köksal](https://github.com/akoksal)
 
 #Agenda
+* Task tracking and divison on Use Cases
 * Task tracking and division on Use Case Scenarios
 * Task tracking and division on Use Case Diagram
 * Distribute weekly responsibilities
