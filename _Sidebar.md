@@ -7,6 +7,7 @@
 * [Mobile Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Mobile-Mock-up)
 * [Web Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Web-Mockup)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Use-Case-Diagram)
+* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group11/wiki/Scenarios)
 
 
 ## Assignments
