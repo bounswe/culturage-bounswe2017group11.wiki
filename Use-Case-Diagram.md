@@ -34,6 +34,38 @@
 * System saves the last version of the heritage item to show it under revisions tab.
 * System shows the updated version of heritage item.
  
+## Use Case 13
+**Name:** Check reported post
+
+**Actor:** Moderators
+
+**Preconditions:** The post must have been flagged by a registered user
+
+**Action Steps:** 
+
+1. Moderator is notified by the system when the user reports the post.
+2. Moderator clicks the button to view the post.
+
+**Postcondition:**:
+
+* Inappropriate posts are checked by the moderator.
+
+## Use Case 14
+**Name:** Take action on reported posts
+
+**Actor:** Moderators
+
+**Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
+
+**Action Steps:** 
+
+1. Moderator views the post
+2. Deletes the post if it is necessary, leaves it as it is otherwise.
+
+**Postcondition:**:
+
+* Inappropriate posts are cleaned from the system.
+* Reports are checked by the moderator.
 
 
 
