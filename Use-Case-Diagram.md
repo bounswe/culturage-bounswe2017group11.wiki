@@ -1,5 +1,40 @@
 ![Use Case Diagram](https://github.com/bounswe/bounswe2017group11/blob/master/UseCaseDiagram.png)
 
+## Use Case 1
+**Name:** Sign Up
+
+**Actor:** Guests
+
+**Preconditions:** User must have an email address.
+
+**Action Steps:** 
+
+1. Unregistered user clicks on "Sign Up Now" button, if he/she's on mobile.
+2. User enters a valid username, an email address and a password and proceeds. 
+3. User confirms his/her account via confirmation email sent by the system.
+
+**Postconditions:**
+
+* User is now a Registered User. 
+
+## Use Case 2
+**Name:** Forget Password
+
+**Actor:** Registered Users
+
+**Preconditions:** User must have an active account.
+
+**Action Steps:** 
+
+1. User clicks on "Forgot Password?" button.
+2. User enters the email address of his/her account.
+3. User clicks on the link sent via a confirmation link.
+4. User chooses a new password for his/her account.
+
+**Postconditions:**
+
+* User's password is updated.
+
 ## Use Case 5
 **Name:** View Post
 
@@ -12,7 +47,7 @@
 1. User finds the heritage items he/she interested in on the webpage or application. 
 2. User reads, listens or watches about the selected heritage item. 
 
-**Postcondition:**:
+**Postconditions:**
 
 * Guest, Registered User or Moderator is able to view the heritage item. 
 
@@ -29,7 +64,7 @@
 2. User clicks the Edit button.
 3. User clicks the Save button after making some modifications.   
 
-**Postcondition:**:
+**Postconditions:**
 
 * System saves the last version of the heritage item to show it under revisions tab.
 * System shows the updated version of heritage item.
@@ -46,7 +81,7 @@
 1. Moderator is notified by the system when the user reports the post.
 2. Moderator clicks the button to view the post.
 
-**Postcondition:**:
+**Postconditions:**
 
 * Inappropriate posts are checked by the moderator.
 
@@ -62,10 +97,9 @@
 1. Moderator views the post
 2. Deletes the post if it is necessary, leaves it as it is otherwise.
 
-**Postcondition:**:
+**Postconditions:**
 
 * Inappropriate posts are cleaned from the system.
 * Reports are checked by the moderator.
-
 
 
