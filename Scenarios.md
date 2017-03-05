@@ -1,0 +1,40 @@
+## Scenario #1
+
+* **Actor:** Leyla (a guest)
+* **Goal Task:** Be a registered user and add a heritage item
+* **Actions:**
+  1. Leyla is a very curious person about cultural heritage, especially the ones located in İstanbul.
+  2. Leyla reads and investigates interesting items through website.
+  3. Leyla searches and recognizes that one of the heritage items cannot be found on the platform.
+  4. Leyla wants to add a heritage item, but she finds out she needs to register first.
+  5. Leyla goes to the sign up page, fills up her personal information.
+  6. Leyla, as a registered user, adds the missing item and shares her knowledge with other heritage lovers.
+* **Postconditions:**
+  * Leyla becomes a registered user and contributes to website.
+
+## Scenario #2
+
+* **Actor:** Lucas (a registered user)
+* **Goal Task:** Search for item-specific knowledge
+* **Actions:**
+  1. Lucas is on a travel, sightsees the cultural heritage of India.
+  2. Lucas wants to learn the history and the unknown details of Taj Mahal.
+  3. Lucas opens the mobile app of the heritage platform, finds the item page of Taj Mahal.
+  4. Lucas surfs through the item page, sees Taj Mahal related information and learns five ws and one h of the place.
+  5. Lucas also gets information about nearby heritage items and finds similar ones thanks to semantic tagging.
+* **Postconditions:**
+  * Lucas reaches his goal and gets detailed information of the place where he travels.
+
+## Scenario #3
+
+* **Actor:** Lily (a registered user)
+* **Goal Task:** Add annotations to a heritage item
+* **Actions:**
+  1. Lily is a folklore researcher, interested in Balkan musics.
+  2. Lily wants to share her research results with the other people who are interested in literature and folklore.
+  3. Lily has some annotations on the song of "Jovano" which is a traditional Macedonian folk song.
+  4. Lily opens the item page of "Jovano", reviews the annotations added before.
+  5. Lily adds new annotations which are the outcomes and the research notes of her study.
+* **Postconditions:**
+  * Lily shares her research data with other people thanks to the annotation system.
+
