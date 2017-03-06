@@ -86,7 +86,7 @@
 
 * System shows the current rate of the item.
 
-## Use Case 
+## Use Case 8
 **Name:** Report an Item
 
 **Actor:** Registered Users
@@ -137,4 +137,25 @@
 * Inappropriate posts are cleaned from the system.
 * Reports are checked by the moderator.
 
+## Use Case 16
+**Name:** Editing the profile page
 
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged into the system
+                ** System has already created a profile page after a user signed up. 
+
+**Action Steps:** 
+
+1. User goes to his/her profile page.  
+2. User clicks "Profile Settings" button to edit/update his/her profile information. 
+3. Setting page opens and user edits his/her information.
+4. User uploads a profile photo by clicking the "Upload Profile Photo" button.
+5. User clicks "Save" button to save changes.
+6. System gets notified and saves changes
+  
+**Postconditions:**
+
+* System records and shows the updated version of the profile page.
+* System shows the profile photo in case the user uploads a photo.
+* System shows a default image in case user doesn't uploads a photo.
