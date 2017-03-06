@@ -138,12 +138,31 @@
 * Reports are checked by the moderator.
 
 ## Use Case 16
+**Name:** Share an Item
+
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged into the system  
+
+**Action Steps:** 
+
+1. User opens the item he/she wants to share.
+2. User clicks the "Share" button.
+3. Pop-up windows opens and share-supported platforms are shown.
+4. User chooses one of the platforms that she/he wants to share the item on.
+5. System creates an Url for the item and connects the API of the platform chosen.
+  
+**Postconditions:**
+
+* System is capable of creating read-only Url for supported platforms.
+
+## Use Case 17
 **Name:** Editing the profile page
 
 **Actor:** Registered Users
 
-**Preconditions:** User must be logged into the system
-                ** System has already created a profile page after a user signed up. 
+**Preconditions:** User must be logged into the system  
+                * System has already created a profile page after a user signed up. 
 
 **Action Steps:** 
 
@@ -152,10 +171,12 @@
 3. Setting page opens and user edits his/her information.
 4. User uploads a profile photo by clicking the "Upload Profile Photo" button.
 5. User clicks "Save" button to save changes.
-6. System gets notified and saves changes
+6. System gets notified and saves changes.
   
 **Postconditions:**
 
 * System records and shows the updated version of the profile page.
 * System shows the profile photo in case the user uploads a photo.
 * System shows a default image in case user doesn't uploads a photo.
+
+
