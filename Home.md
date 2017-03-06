@@ -1,4 +1,6 @@
-**Welcome to the bounswe2017group11 wiki!**
+## Welcome to the bounswe2017group11 wiki!
+
+![](http://i.hizliresim.com/ZZDbGk.jpg)
 
 ## Group Members
 * [Hilal Benzer] (https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
