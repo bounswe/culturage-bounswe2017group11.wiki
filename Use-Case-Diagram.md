@@ -68,7 +68,42 @@
 
 * System saves the last version of the heritage item to show it under revisions tab.
 * System shows the updated version of heritage item.
- 
+
+## Use Case 7
+**Name:** Rating an Item
+
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged into the system
+
+**Action Steps:** 
+
+1. User views the item he/she wants to rate.  
+2. User clicks one of 5 stars each corresponded with a number from 1 to 5. 
+3. Rating of the item gets updated by the system. 
+
+**Postconditions:**
+
+* System shows the current rate of the item.
+
+## Use Case 
+**Name:** Report an Item
+
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged into the system
+
+**Action Steps:** 
+
+1. User views the item he/she wants to report.  
+2. User clicks the "Report the item" button in the page. 
+3. System moderator gets notified. 
+
+**Postconditions:**
+
+* System sends an email to the user to figure out the reason of reporting
+* Moderator then decides whether or not removing the item.
+
 ## Use Case 13
 **Name:** Check reported post
 
