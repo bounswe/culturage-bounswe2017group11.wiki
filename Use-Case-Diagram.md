@@ -33,7 +33,40 @@
 
 **Postconditions:**
 
-* User's password is updated.
+* User's password is updated.  
+
+## Use Case 3
+**Name:** Search
+
+**Actor:** Guest, Registered User, Moderator
+
+**Preconditions:** None.
+
+**Action Steps:** 
+
+1. User types what he/she wants to search about and presses enter (click search, touches the button).
+2. From the listed results user picks what she/he is interested in.
+
+**Postconditions:**
+
+* User found what he was looking for. 
+
+## Use Case 4
+**Name:** Upload
+
+**Actor:** Registered User
+
+**Preconditions:** User must have an active account.
+
+**Action Steps:** 
+
+1. User clicks on "upload" button.
+2. From the page that appears, user clicks "upload file from device" button.
+3. User chooses a figure and clicks "ok".
+
+**Postconditions:**
+
+* User's figure is on the system now.
 
 ## Use Case 5
 **Name:** View Post
