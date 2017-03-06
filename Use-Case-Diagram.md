@@ -137,7 +137,44 @@
 * System sends an email to the user to figure out the reason of reporting
 * Moderator then decides whether or not removing the item.
 
-## Use Case 13
+## Use Case 11
+**Name:** Tag Heritage Item
+**Actor:** Registered Users, Moderators
+**Preconditions:** Person must be logged in to the system, system has already created a heritage page
+**Action Steps:**
+1.User opens the heritage item via website, plugin or mobile app.
+2.User clicks the add tag button.
+3.User types the tag.
+4.User clicks the save button.
+5.Tag list of the heritage item updated by the system.
+**Post-conditions:**
+*System shows the updated tag list of the item.
+
+##Use Case 12
+**Name:** Follow Discussion
+**Actor:** Registered Users
+**Preconditions:** User must be logged in to the system.
+**Action Steps:**
+1.User opens the user page that he/she wants to follow.
+2.User clicks the follow button.
+**Post-conditions:**
+*Followed user gets a notification which states who followed him/her.
+*Followed user is added to followed users list
+*Following user is added to following users list of followed person
+
+##Use Case 13
+**Name:** Unfollow Discussion
+**Actor:** Registered Users
+**Preconditions:**User must be logged in to the system. User must be following the user who he/she wants to unfollow.
+**Action Steps:**
+1.User opens the user page that he/she wants to unfollow.
+2.User clicks the unfollow button.
+**Post-conditions:**
+*Unfollowed user is removed from followed users list.
+*Unfollowing user is removed from following users list of unfollowed person.
+
+
+## Use Case 14
 **Name:** Check reported post
 
 **Actor:** Moderators
@@ -153,7 +190,7 @@
 
 * Inappropriate posts are checked by the moderator.
 
-## Use Case 14
+## Use Case 15
 **Name:** Take action on reported posts
 
 **Actor:** Moderators
@@ -170,7 +207,7 @@
 * Inappropriate posts are cleaned from the system.
 * Reports are checked by the moderator.
 
-## Use Case 16
+## Use Case 17
 **Name:** Share an Item
 
 **Actor:** Registered Users
@@ -189,7 +226,7 @@
 
 * System is capable of creating read-only Url for supported platforms.
 
-## Use Case 17
+## Use Case 18
 **Name:** Editing the profile page
 
 **Actor:** Registered Users
