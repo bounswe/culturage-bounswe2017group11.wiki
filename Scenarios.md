@@ -38,3 +38,16 @@
 * **Postconditions:**
   * Lily shares her research data with other people thanks to the annotation system.
 
+## Scenario #4
+
+* **Actor:** Mecnun(a registered user)
+* **Goal Task:** Change forgetten password
+* **Actions:**
+  1. Mecnun uses culteral heritage platform for many years via mobile application
+  2. Mecnun wants to change his phone with better one
+  3. Mecnun installs culteral heritage platform on his new phone and try to login 
+  4. Mecnun realizes that he forgot his password and try to get new one
+  5. Mecnun gets new password by using his email address
+* **Postconditions:**
+  * Mecnun continues to use culteral heritage platform 
+
