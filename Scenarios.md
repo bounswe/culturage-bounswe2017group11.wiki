@@ -51,3 +51,28 @@
 * **Postconditions:**
   * Mecnun continues to use culteral heritage platform 
 
+## Scenario #5
+
+* **Actor:** Sarah (a registered user)
+* **Goal Task:** Rating an item
+* **Actions:**
+  1. Sarah visits Rhodes for the first time in her life
+  2. Sarah is excited to see Grand Master Palace
+  3. Sarah spends one day on this historic place
+  4. Sarah opens the mobile app of the heritage platform, finds the item page of Grand Master Palace
+  5. Sarah rates Grand Master Palace and gives five star to draw attentions of other users on this place
+* **Postconditions:**
+  * Sarah reaches his goal and happy to use culturel heritage platform
+
+## Scenario #6
+
+* **Actor:** Teoman (a registered user)
+* **Goal Task:** Report an item
+* **Actions:**
+  1. Teoman is senior art student in Middle East Tehnical University
+  2. Teoman follows culteral heritage platform to learn more about his culture
+  3. Teoman notice misinformation about Ephesus when strolling on culteral heritage platform
+  4. Teoman reports the item to inform about misinformation
+  5. Teoman gets system message and reply it with explanation of misinformation
+* **Postconditions:**
+  * Teoman is happy to correct a wrong information
