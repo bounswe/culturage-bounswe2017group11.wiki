@@ -153,25 +153,25 @@
 ##Use Case 12
 **Name:** Follow Discussion
 **Actor:** Registered Users
-**Preconditions:** User must be logged in to the system.
+**Preconditions:** User must be logged in to the system, system has already created a discussion
 **Action Steps:**
-1.User opens the user page that he/she wants to follow.
+1.User opens the discussion that he/she wants to follow.
 2.User clicks the follow button.
 **Post-conditions:**
-*Followed user gets a notification which states who followed him/her.
-*Followed user is added to followed users list
-*Following user is added to following users list of followed person
+*User gets an email when somethings changed on discussion.
+*Followed discussion is added to followed discussion list
+*Following user is added to followers list of followed discussion
 
 ##Use Case 13
 **Name:** Unfollow Discussion
 **Actor:** Registered Users
-**Preconditions:**User must be logged in to the system. User must be following the user who he/she wants to unfollow.
+**Preconditions:**User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
 **Action Steps:**
-1.User opens the user page that he/she wants to unfollow.
+1.User opens the discussion that he/she wants to unfollow.
 2.User clicks the unfollow button.
 **Post-conditions:**
-*Unfollowed user is removed from followed users list.
-*Unfollowing user is removed from following users list of unfollowed person.
+*Unfollowed discussion is removed from followed discussions list.
+*Unfollowing user is removed from followers list of unfollowed discussion.
 
 
 ## Use Case 14
