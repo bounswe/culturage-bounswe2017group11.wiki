@@ -139,39 +139,57 @@
 
 ## Use Case 11
 **Name:** Tag Heritage Item
+
 **Actor:** Registered Users, Moderators
+
 **Preconditions:** Person must be logged in to the system, system has already created a heritage page
+
 **Action Steps:**
-1.User opens the heritage item via website, plugin or mobile app.
-2.User clicks the add tag button.
-3.User types the tag.
-4.User clicks the save button.
-5.Tag list of the heritage item updated by the system.
+
+1. User opens the heritage item via website, plugin or mobile app.
+2. User clicks the add tag button.
+3. User writes name of the tag.
+4. User clicks the save button.
+5. Tag list of the heritage item updated by the system.
+
 **Post-conditions:**
-*System shows the updated tag list of the item.
+
+* System shows the updated tag list of the item.
 
 ##Use Case 12
 **Name:** Follow Discussion
+
 **Actor:** Registered Users
+
 **Preconditions:** User must be logged in to the system, system has already created a discussion
+
 **Action Steps:**
-1.User opens the discussion that he/she wants to follow.
-2.User clicks the follow button.
+
+1. User opens the discussion that he/she wants to follow.
+2. User clicks the follow button.
+
 **Post-conditions:**
-*User gets an email when somethings changed on discussion.
-*Followed discussion is added to followed discussion list
-*Following user is added to followers list of followed discussion
+
+* User gets an email when somethings changed on discussion.
+* Followed discussion is added to followed discussion list
+* Following user is added to followers list of followed discussion
 
 ##Use Case 13
 **Name:** Unfollow Discussion
+
 **Actor:** Registered Users
+
 **Preconditions:**User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
+
 **Action Steps:**
-1.User opens the discussion that he/she wants to unfollow.
-2.User clicks the unfollow button.
+
+1. User opens the discussion that he/she wants to unfollow.
+2. User clicks the unfollow button.
+
 **Post-conditions:**
-*Unfollowed discussion is removed from followed discussions list.
-*Unfollowing user is removed from followers list of unfollowed discussion.
+
+* Unfollowed discussion is removed from followed discussions list.
+* Unfollowing user is removed from followers list of unfollowed discussion.
 
 
 ## Use Case 14
@@ -207,7 +225,7 @@
 * Inappropriate posts are cleaned from the system.
 * Reports are checked by the moderator.
 
-## Use Case 17
+## Use Case 16
 **Name:** Share an Item
 
 **Actor:** Registered Users
@@ -226,7 +244,7 @@
 
 * System is capable of creating read-only Url for supported platforms.
 
-## Use Case 18
+## Use Case 17
 **Name:** Editing the profile page
 
 **Actor:** Registered Users
