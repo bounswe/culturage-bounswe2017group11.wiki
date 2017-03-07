@@ -168,7 +168,7 @@
 
 **Action Steps:** 
 
-1. User opens the item page he/she wants to comment.  
+1. User opens the item page he/she wants to add annotations.  
 2. User clicks the annotations button to add annotations.
 3. User clicks the image to add annotations on it.
 4. User add his text/tags to define annotations.
