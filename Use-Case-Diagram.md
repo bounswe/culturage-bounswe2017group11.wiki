@@ -137,6 +137,50 @@
 * System sends an email to the user to figure out the reason of reporting
 * Moderator then decides whether or not removing the item.
 
+
+
+
+## Use Case 9
+**Name:** Adding Comments
+
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged into the system  
+
+**Action Steps:** 
+
+1. User opens the item page he/she wants to comment.  
+2. User writes his/her comment on the comment bar. 
+3. User clicks submit.
+
+**Postconditions:**
+
+* System updates the item page with users' comments.
+
+
+
+## Use Case 10
+**Name:** Adding Annotations
+
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged into the system  
+
+**Action Steps:** 
+
+1. User opens the item page he/she wants to comment.  
+2. User clicks the annotations button to add annotations.
+3. User clicks the image to add annotations on it.
+4. User add his text/tags to define annotations.
+5. User clicks submit.
+ 
+
+**Postconditions:**
+
+* System updates the item page with annotations.
+* System updates the item image with blue dots that show the annotation's places.
+
+
 ## Use Case 11
 **Name:** Tag Heritage Item
 
@@ -266,5 +310,4 @@
 * System records and shows the updated version of the profile page.
 * System shows the profile photo in case the user uploads a photo.
 * System shows a default image in case user doesn't uploads a photo.
-
 
