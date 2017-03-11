@@ -28,13 +28,13 @@ Computer Engineering Lounge
 #To-Do
 * [Rıza Özçelik](https://github.com/rizaozcelik) will send an email to the assistant to discuss UML.
  (Due: 12/03/2017 ,23:59)
-* Class Diagram will be created :  (Due: 11/03/2017 ,23:59)
+* Class Diagram will be created :  (Due: 11/03/2017, 23:59)
    1. [Hilal Benzer](https://github.com/Hilal-Benzer)
    2. [Giray Eryılmaz](https://github.com/giray104)
    3. [Ezgi Yücetürk](https://github.com/otugen)
    4. [Rıza Özçelik](https://github.com/rizaozcelik)
    5. [Barın Özmen](https://github.com/ozmenbrn)
-* Sequence Diagrams will be created by using Class Diagram and Use Cases. (Due: 13/03/2017 ,23:59)
+* Sequence Diagrams will be created by using Class Diagram and Use Cases. (Due: 13/03/2017, 23:59)
    1. [Abdullatif Köksal](https://github.com/akoksal) is assigned to do sequence diagrams of Use Cases 1, 2, 3, and 4.
    2. [Halil Kalkan](https://github.com/halilkalkan) is assigned to do sequence diagrams of Use Cases 5, 6, and 7.
    3. [Mustafa Enes Çakır](https://github.com/EnesCakir) is assigned to do sequence diagrams of Use Cases 8, 9, 10, and 11.
