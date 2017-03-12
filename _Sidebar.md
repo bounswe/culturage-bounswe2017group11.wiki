@@ -8,7 +8,7 @@
 * [Web Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Web-Mockup)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Use-Case-Diagram)
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group11/wiki/Scenarios)
-* [Class Diagram] (bounswe2017group11/Class Diagram.jpg)
+* [Class Diagram] (https://github.com/bounswe/bounswe2017group11/Class Diagram.jpg)
 
 ## Assignments
 * [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
