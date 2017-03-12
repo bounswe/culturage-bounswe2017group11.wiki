@@ -1,4 +1,4 @@
-![Use Case Diagram](bounswe2017group11/UseCaseDiagram.png)
+![Use Case Diagram](https://github.com/bounswe/bounswe2017group11/blob/b0fc5154c14c60e0a5b04d80e4c77669fc3bbfe0/UseCaseDiagram.png)
 
 ## Use Case 1
 **Name:** Sign Up
