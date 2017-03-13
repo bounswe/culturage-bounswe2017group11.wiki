@@ -78,3 +78,14 @@
 **Post-conditions:**
 
 * System shows the updated tag list of the item.
+
+
+## Use Case 15
+**Name:** Take action on reported posts
+
+**Actor:** Moderators
+
+**Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
+
+**Action Steps:** 
+![](https://www.lucidchart.com/publicSegments/view/216b9a69-bf44-4e52-a65c-82d5b28a6958/image.jpeg)
