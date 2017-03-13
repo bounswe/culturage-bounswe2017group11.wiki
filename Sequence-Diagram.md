@@ -1,4 +1,4 @@
-## Use Case 8
+## Sequence Diagram 8
 **Name:** Report an Item
 
 **Actor:** Registered Users
@@ -19,7 +19,7 @@
 
 
 
-## Use Case 9
+## Sequence Diagram 9
 **Name:** Adding Comments
 
 **Actor:** Registered Users
@@ -38,7 +38,7 @@
 
 
 
-## Use Case 10
+## Sequence Diagram 10
 **Name:** Adding Annotations
 
 **Actor:** Registered Users
@@ -60,7 +60,7 @@
 * System updates the item image with blue dots that show the annotation's places.
 
 
-## Use Case 11
+## Sequence Diagram 11
 **Name:** Tag Heritage Item
 
 **Actor:** Registered Users, Moderators
@@ -79,8 +79,8 @@
 
 * System shows the updated tag list of the item.
 
-##Use Case 12
-(the diagram is below the Use Case 13)
+## Sequence Diagram 12
+(the diagram is below the Sequence Diagram 13)
 
 **Name:** Follow Discussion
 
@@ -99,7 +99,7 @@
 * Followed discussion is added to followed discussion list
 * Following user is added to followers list of followed discussion
 
-##Use Case 13
+## Sequence Diagram 13
 **Name:** Unfollow Discussion
 
 **Actor:** Registered Users
@@ -118,7 +118,7 @@
 
 ![Follow/Unfollow Discussion](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Follow%20Discussion.jpg)
 
-## Use Case 14
+## Sequence Diagram 14
 **Name:** Check reported post
 
 **Actor:** Moderators
@@ -136,7 +136,7 @@
 
 ![Check reported](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Check%20reported.jpg)
 
-## Use Case 15
+## Sequence Diagram 15
 **Name:** Take action on reported posts
 
 **Actor:** Moderators
@@ -146,7 +146,7 @@
 **Action Steps:** 
 ![](https://www.lucidchart.com/publicSegments/view/216b9a69-bf44-4e52-a65c-82d5b28a6958/image.jpeg)
 
-## Use Case 16
+## Sequence Diagram 16
 **Name:** Share an Item
 
 **Actor:** Registered Users
@@ -157,7 +157,7 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3ebc4/image.jpeg)
 
-## Use Case 17
+## Sequence Diagram 17
 **Name:** Editing the profile page
 
 **Actor:** Registered Users
