@@ -79,6 +79,61 @@
 
 * System shows the updated tag list of the item.
 
+##Use Case 12
+(the diagram is below the Use Case 13)
+**Name:** Follow Discussion
+
+**Actor:** Registered Users
+
+**Preconditions:** User must be logged in to the system, system has already created a discussion
+
+**Action Steps:**
+
+1. User opens the discussion that he/she wants to follow.
+2. User clicks the follow button.
+
+**Post-conditions:**
+
+* User gets an email when somethings changed on discussion.
+* Followed discussion is added to followed discussion list
+* Following user is added to followers list of followed discussion
+
+##Use Case 13
+**Name:** Unfollow Discussion
+
+**Actor:** Registered Users
+
+**Preconditions:**User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
+
+**Action Steps:**
+
+1. User opens the discussion that he/she wants to unfollow.
+2. User clicks the unfollow button.
+
+**Post-conditions:**
+
+* Unfollowed discussion is removed from followed discussions list.
+* Unfollowing user is removed from followers list of unfollowed discussion.
+
+![Follow/Unfollow Discussion](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Follow%20Discussion.jpg)
+
+## Use Case 14
+**Name:** Check reported post
+
+**Actor:** Moderators
+
+**Preconditions:** The post must have been flagged by a registered user
+
+**Action Steps:** 
+
+1. Moderator is notified by the system when the user reports the post.
+2. Moderator clicks the button to view the post.
+
+**Postconditions:**
+
+* Inappropriate posts are checked by the moderator.
+
+![Check reported](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Check%20reported.jpg)
 
 ## Use Case 15
 **Name:** Take action on reported posts
