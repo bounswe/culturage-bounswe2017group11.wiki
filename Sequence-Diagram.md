@@ -81,6 +81,7 @@
 
 ##Use Case 12
 (the diagram is below the Use Case 13)
+
 **Name:** Follow Discussion
 
 **Actor:** Registered Users
