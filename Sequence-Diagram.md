@@ -99,7 +99,7 @@
 
 **Action Steps:** 
 
-https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3ebc4/image.jpeg
+![](https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3ebc4/image.jpeg)
 
 ## Use Case 17
 **Name:** Editing the profile page
@@ -111,4 +111,4 @@ https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3e
 
 **Action Steps:** 
 
-https://www.lucidchart.com/publicSegments/view/eb2f6b15-5d71-4a0b-b98f-06e65fb27e20/image.jpeg
+![](https://www.lucidchart.com/publicSegments/view/eb2f6b15-5d71-4a0b-b98f-06e65fb27e20/image.jpeg)
