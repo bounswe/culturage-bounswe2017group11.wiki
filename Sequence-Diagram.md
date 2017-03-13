@@ -16,7 +16,7 @@
 * System sends an email to the user to figure out the reason of reporting
 * Moderator then decides whether or not removing the item.
 
-[](http://i.imgur.com/b0R7hlg.png)
+![](http://i.imgur.com/b0R7hlg.png)
 
 ## Sequence Diagram 9
 **Name:** Adding Comments
@@ -35,7 +35,7 @@
 
 * System updates the item page with users' comments.
 
-[](http://i.imgur.com/W0IrG5N.png)
+![](http://i.imgur.com/W0IrG5N.png)
 
 ## Sequence Diagram 10
 **Name:** Adding Annotations
@@ -58,7 +58,7 @@
 * System updates the item page with annotations.
 * System updates the item image with blue dots that show the annotation's places.
 
-[](http://i.imgur.com/qviV86Q.png)
+![](http://i.imgur.com/qviV86Q.png)
 
 ## Sequence Diagram 11
 **Name:** Tag Heritage Item
@@ -78,7 +78,7 @@
 **Post-conditions:**
 
 * System shows the updated tag list of the item.
-[](http://i.imgur.com/BDQGwV2.png)
+![](http://i.imgur.com/BDQGwV2.png)
 
 ## Sequence Diagram 12
 (the diagram is below the Sequence Diagram 13)
