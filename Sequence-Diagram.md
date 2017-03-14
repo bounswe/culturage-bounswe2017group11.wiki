@@ -16,7 +16,7 @@
 * User is now a Registered User. 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Signup.png)
 
-## Use Case 2
+## Sequence Diagram 2
 **Name:** Forget Password
 
 **Actor:** Registered Users
