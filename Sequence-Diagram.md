@@ -14,7 +14,7 @@
 **Postconditions:**
 
 * User is now a Registered User. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Signup.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Signup.png)
 
 ## Sequence Diagram 2
 **Name:** Forget Password
@@ -33,7 +33,7 @@
 **Postconditions:**
 
 * User's password is updated. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Forget%20Password.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Forget%20Password.png)
 
 ## Sequence Diagram 3
 **Name:** Search
@@ -50,7 +50,26 @@
 **Postconditions:**
 
 * User found what he was looking for. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Search.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Search.png)
+
+## Sequence Diagram 4
+**Name:** Upload
+
+**Actor:** Registered User
+
+**Preconditions:** User must have an active account.
+
+**Action Steps:** 
+
+1. User clicks on "upload" button.
+2. From the page that appears, user clicks "upload file from device" button.
+3. User chooses a figure and clicks "ok".
+
+**Postconditions:**
+
+* User's figure is on the system now.
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Upload.png)
+
 
 ## Sequence Diagram 5
 **Name:** View Post
