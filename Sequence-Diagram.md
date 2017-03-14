@@ -16,6 +16,26 @@
 * User is now a Registered User. 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Signup.png)
 
+## Use Case 2
+**Name:** Forget Password
+
+**Actor:** Registered Users
+
+**Preconditions:** User must have an active account.
+
+**Action Steps:** 
+
+1. User clicks on "Forgot Password?" button.
+2. User enters the email address of his/her account.
+3. User clicks on the link sent via a confirmation link.
+4. User chooses a new password for his/her account.
+
+**Postconditions:**
+
+* User's password is updated. 
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Forget%20Password.png)
+
+
 ## Sequence Diagram 8
 **Name:** Report an Item
 
