@@ -35,6 +35,22 @@
 * User's password is updated. 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Forget%20Password.png)
 
+## Sequence Diagram 3
+**Name:** Search
+
+**Actor:** Guest, Registered User, Moderator
+
+**Preconditions:** None.
+
+**Action Steps:** 
+
+1. User types what he/she wants to search about and presses enter (click search, touches the button).
+2. From the listed results user picks what she/he is interested in.
+
+**Postconditions:**
+
+* User found what he was looking for. 
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Search.png)
 
 ## Sequence Diagram 5
 **Name:** View Post
