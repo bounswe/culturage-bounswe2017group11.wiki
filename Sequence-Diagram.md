@@ -1,3 +1,21 @@
+## Sequence Diagram 1
+**Name:** Sign Up
+
+**Actor:** Guests
+
+**Preconditions:** User must have an email address.
+
+**Action Steps:** 
+
+1. Unregistered user clicks on "Sign Up Now" button, if he/she's on mobile.
+2. User enters a valid username, an email address and a password and proceeds. 
+3. User confirms his/her account via confirmation email sent by the system.
+
+**Postconditions:**
+
+* User is now a Registered User. 
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Signup.png)
+
 ## Sequence Diagram 8
 **Name:** Report an Item
 
