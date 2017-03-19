@@ -3,7 +3,7 @@
 
 ## Project Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group11/wiki/Communication-Plan)
-* [Requirements] (https://github.com/bounswe/bounswe2017group11/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2017group11/wiki/Requirements)
 * [Mobile Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Mobile-Mock-up)
 * [Web Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Web-Mockup)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Use-Case-Diagram)
@@ -12,7 +12,7 @@
 * [Sequence Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
 
 ## Assignments
-* [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
+* [Research on TensorFlow API](https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
 
 ## CmpE352 Meeting Notes
 * [Meeting 1 - 08/02/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-1)
@@ -22,8 +22,8 @@
 * [Meeting 5 - 09/03/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-5)
 
 ## Group Members
-* [Hilal Benzer] (https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
-* [Nihal Ezgi Yücetürk] (https://github.com/bounswe/bounswe2017group11/wiki/Nihal-Ezgi-YUCETURK)
+* [Hilal Benzer](https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
+* [Nihal Ezgi Yücetürk](https://github.com/bounswe/bounswe2017group11/wiki/Nihal-Ezgi-YUCETURK)
 * [Rıza Özçelik](https://github.com/bounswe/bounswe2017group11/wiki/Rıza-Özçelik)
 * [Fatih Aşağıdağ](https://github.com/bounswe/bounswe2017group11/wiki/Fatih-A%C5%9Fa%C4%9F%C4%B1da%C4%9F)
 * [Mustafa Enes Çakır](https://github.com/bounswe/bounswe2017group11/wiki/Mustafa-Enes-%C3%87AKIR)
