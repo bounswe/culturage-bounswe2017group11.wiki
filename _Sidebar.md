@@ -1,5 +1,5 @@
 ## Home
-* [Home] (https://github.com/bounswe/bounswe2017group11/wiki/)
+* [Home](https://github.com/bounswe/bounswe2017group11/wiki/)
 
 ## Project Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2017group11/wiki/Communication-Plan)
@@ -8,8 +8,8 @@
 * [Web Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Web-Mockup)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Use-Case-Diagram)
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group11/wiki/Scenarios)
-* [Class Diagram] (https://github.com/bounswe/bounswe2017group11/blob/master/ClassDiagram.jpg)
-* [Sequence Diagram] (https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
+* [Class Diagram](https://github.com/bounswe/bounswe2017group11/blob/master/ClassDiagram.jpg)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
 
 ## Assignments
 * [Research on TensorFlow API] (https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
