@@ -20,6 +20,7 @@
 * [Meeting 3 - 23/02/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting---3)
 * [Meeting 4 - 02/03/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-4)
 * [Meeting 5 - 09/03/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-5)
+* [Meeting 6 - 09/03/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-6)
 * [Meeting 7 - 20/03/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-7)
 
 ## Group Members
