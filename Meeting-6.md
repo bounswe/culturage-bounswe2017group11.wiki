@@ -2,7 +2,7 @@
 Computer Engineering Lounge
 
 #Date&Time
-09/03/2017, 17:00 - 18:30
+16/03/2017, 17:00 - 18:30
 
 #Attendees
 * [Anıl Seyrek](https://github.com/anilseyrek)
