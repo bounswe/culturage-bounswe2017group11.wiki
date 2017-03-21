@@ -10,6 +10,7 @@
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group11/wiki/Scenarios)
 * [Class Diagram](https://github.com/bounswe/bounswe2017group11/blob/master/ClassDiagram.jpg)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
+* [Project Plan](https://github.com/bounswe/bounswe2017group11/wiki/Project-Plan)
 
 ## Assignments
 * [Research on TensorFlow API](https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
