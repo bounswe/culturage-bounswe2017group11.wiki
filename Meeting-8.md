@@ -1,10 +1,10 @@
-#Location
+# Location
 Computer Engineering Lounge
 
-#Date&Time
+# Date&Time
 06/04/2017, 14:05 - 14:40
 
-#Attendees
+# Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
 * [Giray Eryılmaz](https://github.com/giray104)
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
@@ -13,19 +13,19 @@ Computer Engineering Lounge
 * [Hilal Benzer](https://github.com/Hilal-Benzer)
 * [Abdullatif Köksal](https://github.com/akoksal)
 
-#Agenda
+# Agenda
 * Clarification of the homework.
 * Deciding which external API' s are going to be used.
 * Deciding requirements of the API that is going to be implemented. 
 
-#Actions
+# Actions
 * The programming language that is going to be employed while implementing the API is decided to be Python.
 * Twitter python API, twipy is chosen to be the external API to employ.   
 * Django is decided to be used in the homework as framework.
 * "Two Scoops of Django" is suggested for learning Django. 
 * The next meeting is decided to be on 14/04/2017 Friday at 15.00 instead of usual time .
 
-#To-Do
+# To-Do
 * Every single member will learn basics of using python API' s.(Due: 14/04/2017 ,23:59)
 * Every single member will study basics of using twipy.(Due: 14/04/2017 ,23:59)
 * Every single member will study basics of Django.(Due: 14/04/2017 ,23:59)
