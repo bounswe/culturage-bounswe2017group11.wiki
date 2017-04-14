@@ -1,10 +1,10 @@
-#Location
+# Location
 Computer Engineering Lounge
 
-#Date&Time
+# Date&Time
 16/03/2017, 17:00 - 18:30
 
-#Attendees
+# Attendees
 * [Anıl Seyrek](https://github.com/anilseyrek)
 * [Enes Çakır](https://github.com/enescakir)
 * [Halil Kalkan](https://github.com/halilkalkan)
@@ -12,16 +12,16 @@ Computer Engineering Lounge
 * [Barın Özmen](https://github.com/ozmenbrn)
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Hilal Benzer](https://github.com/Hilal-Benzer)
+* [Hilal Benzer](https://github.com/hilalbenzer)
 * [Abdullatif Köksal](https://github.com/akoksal)
 
-#Agenda
+# Agenda
 * Task tracking and discussion on the feedbacks about Class Diagram
 * Task tracking and discussion on the feedbacks about Sequence Diagrams
 * Discussion and feedbacks on UML Diagram
 * Setting milestones and deliverables, brainstorming about the overall design of the project.
 
-#Actions
+# Actions
 * Sequence diagrams and class diagram are discussed, they will be updated through the next weeks according to the feedbacks.
 * The discrepancy between the sequence diagrams and class diagram were discussed.
 * Sequence-class diagram assignments were decided.
@@ -29,7 +29,7 @@ Computer Engineering Lounge
 * Brainstorming about milestones and overall project plan was made.
 * General headings and dates were set.
 
-#To-Do
+# To-Do
 * Class diagram and sequence diagrams will be revised according to the feedback (Due: 02/04/2017):
    1. [Giray](https://github.com/giray104) and [Abdullatif](https://github.com/akoksal) are assigned to Use Cases 1, 3, 4.
    2. [Rıza](https://github.com/rizaozcelik) and [Halil](https://github.com/halilkalkan) are assigned to Use Cases 5, 6, 7.
