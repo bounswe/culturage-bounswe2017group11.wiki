@@ -1,10 +1,10 @@
-#Location
+# Location
 Computer Engineering Lounge
 
-#Date&Time
+# Date&Time
 16/02/2017, 17:00 - 17:30
 
-#Attendees
+# Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
 * [Giray Eryılmaz](https://github.com/giray104)
 * [Barın Özmen](https://github.com/ozmenbrn)
@@ -16,17 +16,17 @@ Computer Engineering Lounge
 * [Hilal Benzer](https://github.com/hilalbenzer)
 * [Fatih Aşağıdağ](https://github.com/fasagidag) (via Skype)
 
-#Agenda
+# Agenda
 * Talk about requirements of project.
 * Talk about communication plan.
 * Distribute weekly responsibilities
 
-#Actions
+# Actions
 * Project description is discussed.
 * Possible requirements and the scheme are discussed.
 * Communication channels are determined.
 
-#To-Do
+# To-Do
 * The requirements wiki will be created and contiributed by everyone. (Due: 20/02/2017, 23:59)
 * Meeting notes will be posted to github as a wiki page by Rıza. (Due: 19/02/2017, 23:59)
 * Communication notes will be posted to github as a wiki page by Rıza. (Due: 19/02/2017, 23:59)
