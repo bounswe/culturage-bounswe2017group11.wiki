@@ -27,7 +27,7 @@ Computer Engineering Lounge
 # To-Do
 * Use Case Diagram will be created by [Barın Özmen](https://github.com/ozmenbrn) (Due: 02/03/2017 ,23:59)
 * Use Cases be created :  (Due: 06/03/2017 ,23:59)
-   1. "SignUp, Forget Password" will be created by [Hilal Benzer](https://github.com/Hilal-Benzer)
+   1. "SignUp, Forget Password" will be created by [Hilal Benzer](https://github.com/hilalbenzer)
    2. "Search, Upload" will be created by [Giray Eryılmaz](https://github.com/giray104)
    3. "View Post, Edit Heritage Item" will be created by [Halil Kalkan](https://github.com/halilkalkan)
    4. "Rating Item, Report Item" will be created by [Ezgi Yücetürk](https://github.com/otugen)
