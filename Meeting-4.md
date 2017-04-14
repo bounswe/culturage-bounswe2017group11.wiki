@@ -1,30 +1,30 @@
-#Location
+# Location
 Computer Engineering Lounge
 
-#Date&Time
+# Date&Time
 02/03/2017, 17:00 - 18:00
 
-#Attendees
+# Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
 * [Giray Eryılmaz](https://github.com/giray104)
 * [Barın Özmen](https://github.com/ozmenbrn)
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Hilal Benzer](https://github.com/Hilal-Benzer)
+* [Hilal Benzer](https://github.com/hilalbenzer)
 * [Abdullatif Köksal](https://github.com/akoksal)
 
-#Agenda
+# Agenda
 * Task tracking and divison on Use Cases
 * Task tracking and division on Use Case Scenarios
 * Task tracking and division on Use Case Diagram
 
-#Actions
+# Actions
 * Use Cases, Use Case Scenarios and Diagram are discussed and distributed among group members.
 * Uml(Unified Modelling Language) is discussed.
 * From requirement's wiki page, locking heritage item option is discussed and decided to remove due to being unnecessary.
 
-#To-Do
+# To-Do
 * Use Case Diagram will be created by [Barın Özmen](https://github.com/ozmenbrn) (Due: 02/03/2017 ,23:59)
 * Use Cases be created :  (Due: 06/03/2017 ,23:59)
    1. "SignUp, Forget Password" will be created by [Hilal Benzer](https://github.com/Hilal-Benzer)
