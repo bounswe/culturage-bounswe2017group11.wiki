@@ -10,7 +10,7 @@ Computer Engineering Lounge
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Hilal Benzer](https://github.com/Hilal-Benzer)
+* [Hilal Benzer](https://github.com/hilalbenzer)
 * [Abdullatif Köksal](https://github.com/akoksal)
 
 # Agenda
