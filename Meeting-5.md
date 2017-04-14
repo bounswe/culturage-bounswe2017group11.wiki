@@ -1,31 +1,31 @@
-#Location
+# Location
 Computer Engineering Lounge
 
-#Date&Time
+# Date&Time
 09/03/2017, 13:40 - 15:00
 
-#Attendees
+# Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
 * [Giray Eryılmaz](https://github.com/giray104)
 * [Barın Özmen](https://github.com/ozmenbrn)
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Hilal Benzer](https://github.com/Hilal-Benzer)
+* [Hilal Benzer](https://github.com/hilalbenzer)
 * [Abdullatif Köksal](https://github.com/akoksal)
 
-#Agenda
+# Agenda
 * Task tracking and division on Class Diagram
 * Task tracking and division on Sequence Diagram
 * Improvements on UML Diagram
 * Checking use case scenarios 
 
-#Actions
+# Actions
 * UML Diagram and Use Case Scenarios are discussed in the direction of the latest lecture and decided to use extend in UML diagram.
 * Class Diagram is discussed.
 * Sequence Diagram is discussed.
 * In order to finish these requirements, we have decided to split into groups. 
 
-#To-Do
+# To-Do
 * [Rıza Özçelik](https://github.com/rizaozcelik) will send an email to the assistant to discuss UML.
  (Due: 12/03/2017 ,23:59)
 * Class Diagram will be created :  (Due: 11/03/2017, 23:59)
