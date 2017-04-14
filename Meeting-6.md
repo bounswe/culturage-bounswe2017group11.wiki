@@ -34,7 +34,7 @@ Computer Engineering Lounge
    1. [Giray](https://github.com/giray104) and [Abdullatif](https://github.com/akoksal) are assigned to Use Cases 1, 3, 4.
    2. [Rıza](https://github.com/rizaozcelik) and [Halil](https://github.com/halilkalkan) are assigned to Use Cases 5, 6, 7.
    3. [Barın](https://github.com/ozmenbrn) and [Enes](https://github.com/enescakir) are assigned to Use Cases 8, 9, 10.
-   4. [Hilal](https://github.com/Hilal-Benzer) and [Ezgi](https://github.com/otugen) are assigned to Use Cases 15, 16, 17.
+   4. [Hilal](https://github.com/hilalbenzer) and [Ezgi](https://github.com/otugen) are assigned to Use Cases 15, 16, 17.
    5. [Anıl](https://github.com/anilseyrek) and [Fatih](https://github.com/fasagidag) are assigned to Use Cases 11, 12/13, 14.
 * Mini meeting will be held on the project plan and milestones (Date: 20/03/2017, Monday, 15:00)
 * A general draft about the project plan and milestones will be written by [Anıl](https://github.com/anilseyrek). (Due: 19/03/2017, 23:59)
