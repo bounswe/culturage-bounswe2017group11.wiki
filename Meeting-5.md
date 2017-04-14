@@ -29,7 +29,7 @@ Computer Engineering Lounge
 * [Rıza Özçelik](https://github.com/rizaozcelik) will send an email to the assistant to discuss UML.
  (Due: 12/03/2017 ,23:59)
 * Class Diagram will be created :  (Due: 11/03/2017, 23:59)
-   1. [Hilal Benzer](https://github.com/Hilal-Benzer)
+   1. [Hilal Benzer](https://github.com/hilalbenzer)
    2. [Giray Eryılmaz](https://github.com/giray104)
    3. [Ezgi Yücetürk](https://github.com/otugen)
    4. [Rıza Özçelik](https://github.com/rizaozcelik)
