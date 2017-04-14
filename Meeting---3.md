@@ -1,10 +1,10 @@
-#Location
+# Location
 Computer Engineering Attic
 
-#Date&Time
+# Date&Time
 23/02/2017, 17:00 - 18:00
 
-#Attendees
+# Attendees
 * [Halil Kalkan](https://github.com/halilkalkan)
 * [Giray Eryılmaz](https://github.com/giray104)
 * [Barın Özmen](https://github.com/ozmenbrn)
@@ -15,12 +15,12 @@ Computer Engineering Attic
 * [Hilal Benzer](https://github.com/Hilal-Benzer)
 * TA A.Cihat Baktır 
 
-#Agenda
+# Agenda
 * Revision of requirements and correction of them based on feedback given by the TA
 * Task tracking and division on Mockup & Requirements
 * Usage of another software rather than Github for group communication and task tracking (Trello)
 
-#Actions
+# Actions
 * Recommendation algorithm will be based on user interactions like follow & favorite ratings and downloaded & uploaded items. Keeping track of search history is unnecessary.   
 * Recommendations on home page is going to be on user-dependent. (What the user searched before)
 * Recommendations on search is going to be based on the item. ( What kind of similar items have been searched before? )
@@ -33,7 +33,7 @@ Computer Engineering Attic
 * Mockup Team = {Anıl, Barın, Halil, Rıza, Fatih}
 * We are going to be using GitHub for task tracking. Trello is off the table. Same task with multiple assignee is going to be managed under one issue and that issue is not going to be closed until each assignee comments 'Done' under the issue.
  
-#To-Do
+# To-Do
 1. Decide what is going to be in the home page ( eg. search bar, hot topics, recommended items ... etc.)  
 2. Requirement 1.1.3.1 should be detailed more.  
 3. Requirement 1.2.1.1.3 should go under the requirement 1.1.1.3 (registered user)  
