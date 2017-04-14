@@ -12,7 +12,7 @@ Computer Engineering Attic
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Anıl Seyrek](https://github.com/anilseyrek)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Hilal Benzer](https://github.com/Hilal-Benzer)
+* [Hilal Benzer](https://github.com/hilalbenzer)
 * TA A.Cihat Baktır 
 
 # Agenda
