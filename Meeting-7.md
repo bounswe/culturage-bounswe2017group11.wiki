@@ -35,7 +35,7 @@ Computer Engineering Lounge
 
 
 * Gantt Chart will be created by using list of milestones and subtask (Due: 20/03/2017, 23:59)
-   1. [Hilal Benzer](https://github.com/Hilal-Benzer)
+   1. [Hilal Benzer](https://github.com/hilalbenzer)
    2. [Giray Eryılmaz](https://github.com/giray104)
    3. [Halil Kalkan](https://github.com/halilkalkan)
    4. [Fatih Aşağıdağ](https://github.com/fasagidag)
