@@ -93,12 +93,32 @@
 
 **Steps:**
 
-| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+| Step | Test Steps                                | Test Data                        | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
 |---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
-| 1 | User fills mandatory fields; ezgiy - 1234 - ezgiy@***.com | Save button transfers fields' data to database      | New user created and added into database                                          | **N/A**       | **N/A**            | **N/A** |
-| 2 | User fills mandatory fields except email.    | User clicks save button, registration process stops | A toast message is shown saying to fill missing field. | **N/A**       | **N/A**            | **N/A** |
+| 1 | User fills mandatory fields; ezgiy - 1234 - ezgiy@***.com | Mandatory fields      | New user created and added into database. Toast message is shown. Back to Login page link appears                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User fills mandatory fields except email.    | Save button. System interruption. | A toast message is shown saying to fill missing field. | **N/A**       | **N/A**            | **N/A** |
 
 **Postcondition:** New user is added into database.
+
+## Test Case 6
+**Title:** Registration to the system.
+
+**Description:** Tagging of heritage items via plugin by registered user.
+
+**Related Requirement:** 1.1.2.12.3
+
+**Preconditions:**
+ * User is already login.
+ * Mentioned heritage item exists on the page.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User start tagging by typing '@' character (on website). | Most related tags       | A drop down menu is displayed which shows most related tags                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User start tagging by typing '@' character.    |  Most related tags   | A suggestion of most related tag appears on the keyboard of the phone | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** New tag is added into the heritage item.
 
 ## Test Case 6
 **Title:** View Contributer.
