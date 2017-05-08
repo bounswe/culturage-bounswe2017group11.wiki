@@ -101,7 +101,7 @@
 **Postcondition:** New user is added into database.
 
 ## Test Case 6
-**Title:** Registration to the system.
+**Title:** Adding tag.
 
 **Description:** Tagging of heritage items via plugin by registered user.
 
@@ -120,7 +120,7 @@
 
 **Postcondition:** New tag is added into the heritage item.
 
-## Test Case 6
+## Test Case 7
 **Title:** View Contributer.
 
 **Description:** To view past contributers of a heritage item.
