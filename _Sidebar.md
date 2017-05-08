@@ -11,7 +11,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2017group11/blob/master/ClassDiagram.jpg)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2017group11/wiki/Project-Plan)
-
+* [Test Cases](https://github.com/bounswe/bounswe2017group11/wiki/Testcase)
 ## Assignments
 * [Research on TensorFlow API](https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
 
