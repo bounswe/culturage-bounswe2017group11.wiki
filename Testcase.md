@@ -40,3 +40,24 @@
 
 **Postcondition:** 'foolish_casanova.mp3' is uploaded to the system.
 
+## Test Case 3
+**Title:** Reset Password & Email.
+
+**Description:** To reset password & email.
+
+**Related Requirement:** 1.1.2.4
+
+**Preconditions:**
+ * User must be logged in.
+ * User must be viewing his/her account page.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks reset password button | Reset password button  | Reset password screen is viewed                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User types new password and submits | Submit new Password button | Password is updated and redirected to user account page. | **N/A**       | **N/A**            | **N/A** |
+
+
+**Postcondition:** User's password is changed.
+
