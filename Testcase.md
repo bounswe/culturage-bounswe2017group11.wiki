@@ -79,3 +79,24 @@
 | 2 | User clicks search button    | Search button near search bar | Heritage items related to the name written is shown to the user.  | **N/A**       | **N/A**            | **N/A** |
 
 **Postcondition:** User views the heritage item that looking for.
+
+## Test Case 5
+**Title:** Registration to the system.
+
+**Description:** To check if an unregistered user can register properly.
+
+**Related Requirement:** 1.1.1.1.1
+
+**Preconditions:**
+ * User is on the registration page.
+ * Mandatory fields of registration are visible.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User fill mandatory fields; ezgiy - 1234 - ezgiy@***.com | Save button transfer fields to database      | New user created and added into database                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User changes  his name to  'cRaZYY_34'    | Save button in the editing dialog | Name is  changed  and user is redirected to his/her profile page. | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** Personal information is modified.
+
