@@ -61,3 +61,21 @@
 
 **Postcondition:** User's password is changed.
 
+## Test Case 4
+**Title:** Search heritage items with their names.
+
+**Description:** To search items from search bar with giving name.
+
+**Related Requirement:** 1.1.4.1
+
+**Preconditions:**
+ * User must be logged in.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks search bar and types name of heritage item to it. | Search bar in top of the page     | Heritage item name is written                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User clicks search button    | Search button near search bar | Heritage items related to the name written is shown to the user.  | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** User views the heritage item that looking for.
