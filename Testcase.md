@@ -157,3 +157,22 @@
 | 2 | User clicks on follow user button. | Follow user button  | A message is shown saying that user is now following them  | **N/A**       | **N/A**            | **N/A** |
 
 **Postcondition:** User is able to follow user's contribution to the website.
+
+## Test Case 9
+**Title:** Sharing an item.
+
+**Description:** To share an item through an external website.
+
+**Related Requirement:** 1.1.1.3
+
+**Preconditions:**
+ None
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks the share with Twitter button | Share with twitter button  | Cultural heritage item is shared via Twitter | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** User is able to share an item she/he finds interesting.
+
