@@ -1,0 +1,42 @@
+## Test Case 1
+**Title:** Edit Profile Page.
+
+**Description:** To modify personal information.
+
+**Related Requirement:** 1.1.2.3
+
+**Preconditions:**
+ * User must be logged in.
+ * User must be viewing his/her own profile page.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks the field wants to  be edited | Edit buttons in profile page      | Editing dialog is opened                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User changes  his name to  'cRaZYY_34'    | Save button in the editing dialog | Name is  changed  and user is redirected to his/her profile page. | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** Personal information is modified.
+
+## Test Case 2
+**Title:** Upload Audio Heritage Item
+
+**Description:** To upload existing audio file as heritage item to the system.
+
+**Related Requirement:** 1.1.2.5.3
+
+**Preconditions:**
+ * User must be logged in.
+ * User must be viewing uploading screen.
+ * An audio file must exist in the system.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks upload button | Upload button      | Upload screen is viewed                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User uploads audio file 'foolish_casanova.mp3'   | Audio uploading button | File is uploaded and user is redirected to item's page. | **N/A**       | **N/A**            | **N/A** |
+
+
+**Postcondition:** 'foolish_casanova.mp3' is uploaded to the system.
+
