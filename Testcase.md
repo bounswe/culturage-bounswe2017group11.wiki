@@ -139,4 +139,21 @@
 
 **Postcondition:** User founds list of past contributers.
 
+## Test Case 8
+**Title:** Follow another user.
 
+**Description:** To be notified when a particular user makes a contribution.
+
+**Related Requirement:** 1.1.2.6
+
+**Preconditions:**
+ * User must be logged in.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks the link to the profile page of the user she/he wants to follow. | Profile page link  | Profile page of the user is viewed   | **N/A**       | **N/A**            | **N/A** |
+| 2 | User clicks on follow user button. | Follow user button  | A message is shown saying that user is now following them  | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** User is able to follow user's contribution to the website.
