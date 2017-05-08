@@ -172,7 +172,7 @@
 
 | Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
 |---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
-| 1 | User clicks the share with Twitter button | Share with twitter button  | Cultural heritage item is shared via Twitter | **N/A**       | **N/A**            | **N/A** |
+| 1 | User clicks the share with Twitter button | Share with Twitter button  | User is redirected to "Share a Link" page in Twitter| **N/A**       | **N/A**            | **N/A** |
 
 **Postcondition:** User is able to share an item she/he finds interesting.
 
