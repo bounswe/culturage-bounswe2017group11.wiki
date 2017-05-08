@@ -100,3 +100,23 @@
 
 **Postcondition:** New user is added into database.
 
+## Test Case 6
+**Title:** View Contributer.
+
+**Description:** To view past contributers of a heritage item.
+
+**Related Requirement:** 1.1.2.13
+
+**Preconditions:**
+ * User must be logged in.
+ * User must be viewing a heritage item.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks show contributes button. | item history page      | List of contributers appear                                          | **N/A**       | **N/A**            | **N/A** |
+
+**Postcondition:** User founds list of past contributers.
+
+
