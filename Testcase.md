@@ -95,8 +95,8 @@
 
 | Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
 |---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
-| 1 | User fill mandatory fields; ezgiy - 1234 - ezgiy@***.com | Save button transfer fields to database      | New user created and added into database                                          | **N/A**       | **N/A**            | **N/A** |
-| 2 | User changes  his name to  'cRaZYY_34'    | Save button in the editing dialog | Name is  changed  and user is redirected to his/her profile page. | **N/A**       | **N/A**            | **N/A** |
+| 1 | User fills mandatory fields; ezgiy - 1234 - ezgiy@***.com | Save button transfers fields' data to database      | New user created and added into database                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User fills mandatory fields except email.    | User clicks save button, registration process stops | A toast message is shown saying to fill missing field. | **N/A**       | **N/A**            | **N/A** |
 
-**Postcondition:** Personal information is modified.
+**Postcondition:** New user is added into database.
 
