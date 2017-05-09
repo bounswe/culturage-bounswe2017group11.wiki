@@ -197,3 +197,26 @@
 
 
 **Postcondition:** 'tower_of_pisa.jpg' is uploaded to the system.
+
+
+## Test Case 11
+**Title:** Upload Video Heritage Item
+
+**Description:** To upload existing video file as heritage item to the system.
+
+**Related Requirement:** 1.1.2.5.4
+
+**Preconditions:**
+ * User must be logged in.
+ * User must be viewing uploading screen.
+ * A video file must exist in the system.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks upload button | Upload button      | Upload screen is viewed                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User uploads video file 'at_pisa_tower.mp4'   | Image uploading button | File is uploaded and user is redirected to item's page. | **N/A**       | **N/A**            | **N/A** |
+
+
+**Postcondition:** 'at_pisa_tower.mp4' is uploaded to the system.
