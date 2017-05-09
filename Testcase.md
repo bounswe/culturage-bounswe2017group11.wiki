@@ -176,3 +176,24 @@
 
 **Postcondition:** User is able to share an item she/he finds interesting.
 
+## Test Case 10
+**Title:** Upload Image Heritage Item
+
+**Description:** To upload existing image file as heritage item to the system.
+
+**Related Requirement:** 1.1.2.5.2
+
+**Preconditions:**
+ * User must be logged in.
+ * User must be viewing uploading screen.
+ * An image file must exist in the system.
+
+**Steps:**
+
+| Step | Test Steps                                | Test Data                         | Expected Result                                                   | Actual Result | Status (Pass/Fail) | Notes   |
+|---|-------------------------------------------|-----------------------------------|-------------------------------------------------------------------|---------------|--------------------|---------|
+| 1 | User clicks upload button | Upload button      | Upload screen is viewed                                          | **N/A**       | **N/A**            | **N/A** |
+| 2 | User uploads image file 'tower_of_pisa.jpg'   | Image uploading button | File is uploaded and user is redirected to item's page. | **N/A**       | **N/A**            | **N/A** |
+
+
+**Postcondition:** 'tower_of_pisa.jpg' is uploaded to the system.
