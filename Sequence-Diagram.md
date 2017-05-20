@@ -14,7 +14,7 @@
 **Postconditions:**
 
 * User is now a Registered User. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Signup.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/signup.png)
 
 ## Sequence Diagram 2
 **Name:** Forget Password
