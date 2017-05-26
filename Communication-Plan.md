@@ -3,7 +3,7 @@ Communication plan is below.
 
 | Audience   | Reasons to Use | Channel  | Place | Frequency |
 | -----------|:--------------:| :--------:| ------| ----------| 
-| All members| Daily communication, asking questions related jobs, setting meetings | **Whatsapp** | -- | Where needed |
+| All members| Daily communication, asking questions related jobs, setting meetings | **Whatsapp** | -- | When needed |
 | All members| Task distributions, decide on weekly plan|   **Weekly Meetings** | Student Lounge| Every Thursday|
 | All members| Creating issues for  job tracking| **GitHub** | -- | Where issue creation is needed |
 | All members| Participating in meetings where physical attendace not possible | **Skype** | -- | Where face to face communication is desired, but not possible |
