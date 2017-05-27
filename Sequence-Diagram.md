@@ -130,9 +130,9 @@
 
 
 ## Sequence Diagram 8
-**Name:** Report an Item
+**Name:** Report an Item & Check Report
 
-**Actor:** Registered Users
+**Actor:** Registered Users & Moderator
 
 **Preconditions:** User must be logged into the system
 
@@ -141,13 +141,15 @@
 1. User views the item he/she wants to report.  
 2. User clicks the "Report the item" button in the page. 
 3. System moderator gets notified. 
+4. Moderator deletes the item.
 
 **Postconditions:**
 
 * System sends an email to the user to figure out the reason of reporting
 * Moderator then decides whether or not removing the item.
+* Moderator deletes item after decision.
 
-![](http://i.imgur.com/b0R7hlg.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance8.png)
 
 ## Sequence Diagram 9
 **Name:** Adding Comments
@@ -166,7 +168,7 @@
 
 * System updates the item page with users' comments.
 
-![](http://i.imgur.com/W0IrG5N.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance9.png)
 
 ## Sequence Diagram 10
 **Name:** Adding Annotations
@@ -189,7 +191,7 @@
 * System updates the item page with annotations.
 * System updates the item image with blue dots that show the annotation's places.
 
-![](http://i.imgur.com/qviV86Q.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance10.png)
 
 ## Sequence Diagram 11
 **Name:** Tag Heritage Item
@@ -251,24 +253,6 @@
 ![Follow/Unfollow Discussion](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Follow%20Discussion.jpg)
 
 ## Sequence Diagram 14
-**Name:** Check reported post
-
-**Actor:** Moderators
-
-**Preconditions:** The post must have been flagged by a registered user
-
-**Action Steps:** 
-
-1. Moderator is notified by the system when the user reports the post.
-2. Moderator clicks the button to view the post.
-
-**Postconditions:**
-
-* Inappropriate posts are checked by the moderator.
-
-![Check reported](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Check%20reported.jpg)
-
-## Sequence Diagram 15
 **Name:** Take action on reported posts
 
 **Actor:** Moderators
@@ -278,7 +262,7 @@
 **Action Steps:** 
 ![](https://www.lucidchart.com/publicSegments/view/216b9a69-bf44-4e52-a65c-82d5b28a6958/image.jpeg)
 
-## Sequence Diagram 16
+## Sequence Diagram 15
 **Name:** Share an Item
 
 **Actor:** Registered Users
@@ -289,7 +273,7 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3ebc4/image.jpeg)
 
-## Sequence Diagram 17
+## Sequence Diagram 16
 **Name:** Editing the profile page
 
 **Actor:** Registered Users
