@@ -16,24 +16,7 @@
 * User is now a Registered User. 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/signup.png)
 
-## Sequence Diagram 2
-**Name:** Forget Password
 
-**Actor:** Registered Users
-
-**Preconditions:** User must have an active account.
-
-**Action Steps:** 
-
-1. User clicks on "Forgot Password?" button.
-2. User enters the email address of his/her account.
-3. User clicks on the link sent via a confirmation link.
-4. User chooses a new password for his/her account.
-
-**Postconditions:**
-
-* User's password is updated. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Forget%20Password.png)
 
 ## Sequence Diagram 3
 **Name:** Search
@@ -71,62 +54,7 @@
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Upload.png)
 
 
-## Sequence Diagram 5
-**Name:** View Post
 
-**Actor:** Guests, Registered Users, Moderators
-
-**Preconditions:** None.
-
-**Action Steps:** 
-
-1. User finds the heritage items he/she interested in on the webpage or application. 
-2. User reads, listens or watches about the selected heritage item. 
-
-**Postconditions:**
-
-* Guest, Registered User or Moderator is able to view the heritage item. 
-
-![](http://i.imgur.com/tobeVlN.png)
-
-## Sequence Diagram 6
-**Name:** Edit Heritage Item
-
-**Actor:** Registered Users and Moderators
-
-**Preconditions:** Users must be logged in to the system.
-
-**Action Steps:** 
-
-1. User finds and opens the heritage item he/she wants to edit.  
-2. User clicks the Edit button.
-3. User clicks the Save button after making some modifications.   
-
-**Postconditions:**
-
-* System saves the last version of the heritage item to show it under revisions tab.
-* System shows the updated version of heritage item.
-
-![](http://i.imgur.com/K03MTdO.png)
-
-## Sequence Diagram 7
-**Name:** Rating an Item
-
-**Actor:** Registered Users
-
-**Preconditions:** User must be logged into the system
-
-**Action Steps:** 
-
-1. User views the item he/she wants to rate.  
-2. User clicks one of 5 stars each corresponded with a number from 1 to 5. 
-3. Rating of the item gets updated by the system. 
-
-**Postconditions:**
-
-* System shows the current rate of the item.
-
-![](http://i.imgur.com/8NXsrYk.png)
 
 
 ## Sequence Diagram 8
@@ -193,25 +121,6 @@
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance10.png)
 
-## Sequence Diagram 11
-**Name:** Tag Heritage Item
-
-**Actor:** Registered Users, Moderators
-
-**Preconditions:** Person must be logged in to the system, system has already created a heritage page
-
-**Action Steps:**
-
-1. User opens the heritage item via website, plugin or mobile app.
-2. User clicks the add tag button.
-3. User writes name of the tag.
-4. User clicks the save button.
-5. Tag list of the heritage item updated by the system.
-
-**Post-conditions:**
-
-* System shows the updated tag list of the item.
-![](http://i.imgur.com/BDQGwV2.png)
 
 ## Sequence Diagram 12
 
@@ -252,16 +161,6 @@
 * Unfollowing user is removed from followers list of unfollowed discussion.
 
 ![Unfollow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence13.png)
-
-## Sequence Diagram 14
-**Name:** Take action on reported posts
-
-**Actor:** Moderators
-
-**Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
-
-**Action Steps:** 
-![](https://www.lucidchart.com/publicSegments/view/216b9a69-bf44-4e52-a65c-82d5b28a6958/image.jpeg)
 
 ## Sequence Diagram 15
 **Name:** Share an Item
