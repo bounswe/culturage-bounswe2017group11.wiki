@@ -170,7 +170,7 @@
 **Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
 
 **Action Steps:** 
-![](https://github.com/bounswe/bounswe2017group11/commit/c92ff05b20b1a98c6ab56f5deccbb71d9ffa4f70)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/SequenceDiagram14.png)
 
 ## Sequence Diagram 15
 **Name:** Share an Item
@@ -181,6 +181,6 @@
 
 **Action Steps:** 
 
-![](https://github.com/bounswe/bounswe2017group11/commit/c92ff05b20b1a98c6ab56f5deccbb71d9ffa4f70)
+![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/SequenceDiagram15.png)
 
 
