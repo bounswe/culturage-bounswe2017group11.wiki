@@ -148,7 +148,7 @@
 
 **Actor:** Registered Users
 
-**Preconditions:**User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
+**Preconditions:** User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
 
 **Action Steps:**
 
