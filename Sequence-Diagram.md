@@ -214,7 +214,6 @@
 ![](http://i.imgur.com/BDQGwV2.png)
 
 ## Sequence Diagram 12
-(the diagram is below the Sequence Diagram 13)
 
 **Name:** Follow Discussion
 
@@ -233,6 +232,8 @@
 * Followed discussion is added to followed discussion list
 * Following user is added to followers list of followed discussion
 
+![Follow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence12.png)
+
 ## Sequence Diagram 13
 **Name:** Unfollow Discussion
 
@@ -250,7 +251,7 @@
 * Unfollowed discussion is removed from followed discussions list.
 * Unfollowing user is removed from followers list of unfollowed discussion.
 
-![Follow/Unfollow Discussion](https://github.com/bounswe/bounswe2017group11/blob/anilseyrek-web-mockup/Follow%20Discussion.jpg)
+![Unfollow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence13.png)
 
 ## Sequence Diagram 14
 **Name:** Take action on reported posts
