@@ -257,10 +257,7 @@
 
 **Actor:** Moderators
 
-**Preconditions:** 
-
-1. The post must have been checked by the moderator to determine if it is inappropriate.
-2. The user must be logged in as Moderator.
+**Preconditions:** The user must be logged in as Moderator.
 
 **Action Steps:** 
 
