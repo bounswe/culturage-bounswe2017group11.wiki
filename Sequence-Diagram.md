@@ -170,7 +170,7 @@
 **Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
 
 **Action Steps:** 
-![](https://www.lucidchart.com/publicSegments/view/216b9a69-bf44-4e52-a65c-82d5b28a6958/image.jpeg)
+![](https://github.com/bounswe/bounswe2017group11/commit/c92ff05b20b1a98c6ab56f5deccbb71d9ffa4f70)
 
 ## Sequence Diagram 15
 **Name:** Share an Item
@@ -181,6 +181,6 @@
 
 **Action Steps:** 
 
-![](https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3ebc4/image.jpeg)
+![](https://github.com/bounswe/bounswe2017group11/commit/c92ff05b20b1a98c6ab56f5deccbb71d9ffa4f70)
 
 
