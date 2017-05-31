@@ -162,6 +162,16 @@
 
 ![Unfollow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence13.png)
 
+## Sequence Diagram 14
+**Name:** Take action on reported posts
+
+**Actor:** Moderators
+
+**Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
+
+**Action Steps:** 
+![](https://www.lucidchart.com/publicSegments/view/216b9a69-bf44-4e52-a65c-82d5b28a6958/image.jpeg)
+
 ## Sequence Diagram 15
 **Name:** Share an Item
 
@@ -173,14 +183,4 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/c9c81f26-a739-4df2-bd9c-fdfb48a3ebc4/image.jpeg)
 
-## Sequence Diagram 16
-**Name:** Editing the profile page
 
-**Actor:** Registered Users
-
-**Preconditions:** User must be logged into the system  
-                * System has already created a profile page after a user signed up. 
-
-**Action Steps:** 
-
-![](https://www.lucidchart.com/publicSegments/view/eb2f6b15-5d71-4a0b-b98f-06e65fb27e20/image.jpeg)
