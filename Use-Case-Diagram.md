@@ -200,7 +200,7 @@
 
 * System shows the updated tag list of the item.
 
-##Use Case 12
+## Use Case 12
 **Name:** Follow Discussion
 
 **Actor:** Registered Users
@@ -218,12 +218,12 @@
 * Followed discussion is added to followed discussion list
 * Following user is added to followers list of followed discussion
 
-##Use Case 13
+## Use Case 13
 **Name:** Unfollow Discussion
 
 **Actor:** Registered Users
 
-**Preconditions:**User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
+**Preconditions:** User must be logged in to the system. User must be following the discussion he/she wants to unfollow.
 
 **Action Steps:**
 
@@ -258,7 +258,6 @@
 **Actor:** Moderators
 
 **Preconditions:** 
-
 
 1. The post must have been checked by the moderator to determine if it is inappropriate.
 2. The user must be logged in as Moderator.
@@ -297,8 +296,9 @@
 
 **Actor:** Registered Users
 
-**Preconditions:** User must be logged into the system  
-                * System has already created a profile page after a user signed up. 
+**Preconditions:** 
+1. User must be logged into the system  
+2. System has already created a profile page after a user signed up. 
 
 **Action Steps:** 
 
