@@ -162,17 +162,30 @@
 
 ![Unfollow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence13.png)
 
-## Sequence Diagram 14
+## Sequence Diagram 15
 **Name:** Take action on reported posts
 
 **Actor:** Moderators
 
-**Preconditions:** The post must have been checked by the moderator to determine if it is inappropriate.
+**Preconditions:** 
+
+
+1. The post must have been checked by the moderator to determine if it is inappropriate.
+2. The user must be logged in as Moderator.
 
 **Action Steps:** 
+
+1. Moderator views the post
+2. Deletes the post if it is necessary, leaves it as it is otherwise.
+
+**Postconditions:**
+
+* Inappropriate posts are cleaned from the system.
+* Reports are checked by the moderator.
+
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/SequenceDiagram14.png)
 
-## Sequence Diagram 15
+## Sequence Diagram 16
 **Name:** Share an Item
 
 **Actor:** Registered Users
@@ -180,6 +193,16 @@
 **Preconditions:** User must be logged into the system  
 
 **Action Steps:** 
+
+1. User opens the item he/she wants to share.
+2. User clicks the "Share" button.
+3. Pop-up windows opens and share-supported platforms are shown.
+4. User chooses one of the platforms that she/he wants to share the item on.
+5. System creates an Url for the item and connects the API of the platform chosen.
+  
+**Postconditions:**
+
+* System is capable of creating read-only Url for supported platforms.
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/SequenceDiagram15.png)
 
