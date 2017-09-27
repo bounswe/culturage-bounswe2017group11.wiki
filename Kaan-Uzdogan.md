@@ -4,5 +4,6 @@ I'm Kaan Uzdoğan. I'm a senior student studying Computer Engineering at Bogazic
 
 I love traveling, playing football and basketball, and snowboarding. I'm also a music enthusiast who enjoy discovering songs and bands.
 
-Contact me at: kaanuzdogan(at)gmail.com
+Contact me at: kaanuzdogan@gmail.com
+
 Github: kuzdogan
