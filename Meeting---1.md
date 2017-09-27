@@ -11,7 +11,7 @@ Computer Engineering Lounge
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Hilal Benzer] (https://github.com/Hilal-Benzer)
+* [Hilal Benzer](https://github.com/Hilal-Benzer)
 * [Kaan Uzdoğan]
 * [Melike Ermiş]
 
@@ -41,3 +41,4 @@ Computer Engineering Lounge
 * Meeting notes are going to be added on github. - by Ezgi, Due 28/09/2017 Due 10:00 am  
 * W3C Web Annotation Protocol is going be searched and a briefing is gooing to be delivered to rest of the group. - by Giray, Due 19/10/2017 10:00 am.
 * Back-end team is going to meet in this week. - Back-end team, Due 30/09/2017
+
