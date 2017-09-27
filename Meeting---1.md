@@ -42,3 +42,7 @@ Computer Engineering Lounge
 * W3C Web Annotation Protocol is going be searched and a briefing is gooing to be delivered to rest of the group. - by Giray, Due 19/10/2017 10:00 am.
 * Back-end team is going to meet in this week. - Back-end team, Due 30/09/2017
 
+| Back-End Team | Front-End Team | Mobile-Android Team  | Web Plugin Team |
+| -----------|:--------------:| :--------:| ------| 
+| All members| Daily communication, asking questions related jobs, setting meetings | **Whatsapp** | -- | 
+| All members| Task distributions, decide on weekly plan|   **Weekly Meetings** | Student Lounge| 
