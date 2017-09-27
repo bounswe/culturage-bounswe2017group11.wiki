@@ -43,6 +43,8 @@ Computer Engineering Lounge
 * Back-end team is going to meet in this week. - Back-end team, Due 30/09/2017
 
 | Back-End Team | Front-End Team | Mobile-Android Team  | Web Plugin Team |
-| -----------|:--------------:| :--------:| ------| 
-| All members| Daily communication, asking questions related jobs, setting meetings | **Whatsapp** | -- | 
-| All members| Task distributions, decide on weekly plan|   **Weekly Meetings** | Student Lounge| 
+| ---------------|:---------------:| :---------------:| ---------------| 
+| Mustafa Enes Çakır | Hilal Benzer | Barın Özmen | Giray Naim Eryılmaz | 
+| Abdullatif Köksal | Halil Kalkan | Rıza Özçelik | - | 
+| N.Ezgi Yücetürk | Melike Ermiş | - | - |
+| Kaan Uzdoğan | - | - | - |
