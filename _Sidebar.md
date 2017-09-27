@@ -28,7 +28,7 @@
 * [Meeting 10 - 09/05/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-10)
 
 ## CmpE451 Meeting Notes
-* [Meeting 1 - 25/09/2017]()
+* [Meeting 1 - 25/09/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting---1)
 
 ## Group Members
 * [Hilal Benzer](https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
