@@ -33,6 +33,14 @@ Computer Engineering Lounge
 * Heritage item was defined one more time and definition was confirmed. Boundaries of the subject was drawn and accepted.
 * It was decided that back-end team is going to be dispersed into other groups when back-end tasks were finished at scheduled time. Members are going to be able to work as mobile with different teams.
 
+| Back-End Team | Front-End Team | Mobile-Android Team  | Web Plugin Team |
+| ---------------|:---------------:| :---------------:| ---------------| 
+| Mustafa Enes Çakır | Hilal Benzer | Barın Özmen | Giray Naim Eryılmaz | 
+| Abdullatif Köksal | Halil Kalkan | Rıza Özçelik | - | 
+| N.Ezgi Yücetürk | Melike Ermiş | - | - |
+| Kaan Uzdoğan | - | - | - |
+
+
 # To-Do
 * New members are going to create wiki pages and add these on our wiki tables. - by Melike & Kaan, Due 28/09/2017 10:00 am
 * A meeting with our customer is going to be scheduled. - by Rıza, Due 28/09/2017 23:59
@@ -42,9 +50,3 @@ Computer Engineering Lounge
 * W3C Web Annotation Protocol is going be searched and a briefing is gooing to be delivered to rest of the group. - by Giray, Due 19/10/2017 10:00 am.
 * Back-end team is going to meet in this week. - Back-end team, Due 30/09/2017
 
-| Back-End Team | Front-End Team | Mobile-Android Team  | Web Plugin Team |
-| ---------------|:---------------:| :---------------:| ---------------| 
-| Mustafa Enes Çakır | Hilal Benzer | Barın Özmen | Giray Naim Eryılmaz | 
-| Abdullatif Köksal | Halil Kalkan | Rıza Özçelik | - | 
-| N.Ezgi Yücetürk | Melike Ermiş | - | - |
-| Kaan Uzdoğan | - | - | - |
