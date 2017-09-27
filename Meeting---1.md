@@ -12,7 +12,7 @@ Computer Engineering Lounge
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Ezgi Yücetürk](https://github.com/otugen)
 * [Hilal Benzer](https://github.com/Hilal-Benzer)
-* [Kaan Uzdoğan]
+* [Kaan Uzdoğan](https://github.com/kuzogan)
 * [Melike Ermiş]
 
 # Agenda
