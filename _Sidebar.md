@@ -41,3 +41,4 @@
 * [Abdullatif Köksal](https://github.com/bounswe/bounswe2017group11/wiki/Abdullatif-Koksal)
 * [Barın Özmen](https://github.com/bounswe/bounswe2017group11/wiki/Bar%C4%B1n-%C3%96zmen)
 * [Anıl Seyrek](https://github.com/bounswe/bounswe2017group11/wiki/Anıl-Seyrek)
+* [Kaan Uzdogan](https://github.com/bounswe/bounswe2017group11/wiki/Kaan-Uzdogan)
