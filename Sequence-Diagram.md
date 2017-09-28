@@ -14,7 +14,7 @@
 **Postconditions:**
 
 * User is now a Registered User. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/signup.png)
+![Sequence Diagram 1](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence1.png)
 
 
 
@@ -33,7 +33,7 @@
 **Postconditions:**
 
 * User found what he was looking for. 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Search.png)
+![Sequence Diagram 3](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence3.png)
 
 ## Sequence Diagram 4
 **Name:** Upload
@@ -51,11 +51,7 @@
 **Postconditions:**
 
 * User's figure is on the system now.
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/Upload.png)
-
-
-
-
+![Sequence Diagram 4](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence4.png)
 
 ## Sequence Diagram 8
 **Name:** Report an Item & Check Report
@@ -77,7 +73,7 @@
 * Moderator then decides whether or not removing the item.
 * Moderator deletes item after decision.
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance8.png)
+![Sequence Diagram 8](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence8.png)
 
 ## Sequence Diagram 9
 **Name:** Adding Comments
@@ -96,7 +92,7 @@
 
 * System updates the item page with users' comments.
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance9.png)
+![Sequence Diagram 9](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence9.png)
 
 ## Sequence Diagram 10
 **Name:** Adding Annotations
@@ -119,7 +115,7 @@
 * System updates the item page with annotations.
 * System updates the item image with blue dots that show the annotation's places.
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequance10.png)
+![Sequence Diagram 10](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence10.png)
 
 
 ## Sequence Diagram 12
@@ -141,7 +137,7 @@
 * Followed discussion is added to followed discussion list
 * Following user is added to followers list of followed discussion
 
-![Follow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence12.png)
+![Sequence Diagram 12](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence12.png)
 
 ## Sequence Diagram 13
 **Name:** Unfollow Discussion
@@ -160,7 +156,7 @@
 * Unfollowed discussion is removed from followed discussions list.
 * Unfollowing user is removed from followers list of unfollowed discussion.
 
-![Unfollow](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/sequence13.png)
+![Sequence Diagram 13](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence13.png)
 
 ## Sequence Diagram 15
 **Name:** Take action on reported posts
@@ -168,7 +164,6 @@
 **Actor:** Moderators
 
 **Preconditions:** 
-
 
 1. The post must have been checked by the moderator to determine if it is inappropriate.
 2. The user must be logged in as Moderator.
@@ -183,7 +178,7 @@
 * Inappropriate posts are cleaned from the system.
 * Reports are checked by the moderator.
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/SequenceDiagram14.png)
+![Sequence Diagram 15](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence15.png)
 
 ## Sequence Diagram 16
 **Name:** Share an Item
@@ -204,6 +199,5 @@
 
 * System is capable of creating read-only Url for supported platforms.
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2017group11/master/Sequence%20Diagrams/SequenceDiagram15.png)
-
+![Sequence Diagram 16](https://github.com/bounswe/bounswe2017group11/raw/master/resources/sequence_diagrams/sequence16.png)
 
