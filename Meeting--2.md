@@ -29,7 +29,7 @@ Computer Engineering Building - A2
 * Milestones are discussed and Ezgi is assigned for further specifications.
 
 # To-Do
-* Abdullatif Köksal shall realize modifications decided in the meeting. Due: 5/10/2017
+* Abdullatif Köksal shall realize modifications related to requirements decided in the meeting. Due: 5/10/2017
 * GitHub repository shall be re-organized by Enes Çakır to enhance coordination of different teams. Due: 25/09/2017
 * Each member shall perform an initial commit. Due: 5/10/2017
 * Ezgi Yücetürk shall review and detail the milestones. Due: 5/10/2017
