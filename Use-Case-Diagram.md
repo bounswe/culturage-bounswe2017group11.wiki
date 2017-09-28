@@ -1,4 +1,4 @@
-![Use Case Diagram](https://github.com/bounswe/bounswe2017group11/blob/master/Use%20Case%20Diagram.png)
+![Use Case Diagram](https://github.com/bounswe/bounswe2017group11/raw/master/resources/use_case_diagram.png)
 
 ## Use Case 1
 **Name:** Sign Up
@@ -311,4 +311,3 @@
 * System records and shows the updated version of the profile page.
 * System shows the profile photo in case the user uploads a photo.
 * System shows a default image in case user doesn't uploads a photo.
-
