@@ -8,7 +8,7 @@
 * [Web Mockup](https://github.com/bounswe/bounswe2017group11/wiki/Web-Mockup)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Use-Case-Diagram)
 * [Scenarios](https://github.com/bounswe/bounswe2017group11/wiki/Scenarios)
-* [Class Diagram](https://github.com/bounswe/bounswe2017group11/blob/master/ClassDiagram.png)
+* [Class Diagram](https://github.com/bounswe/bounswe2017group11/raw/master/resources/class_diagram.png)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2017group11/wiki/Project-Plan)
 * [Test Cases](https://github.com/bounswe/bounswe2017group11/wiki/Testcase)
