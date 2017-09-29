@@ -30,7 +30,7 @@
 ## CmpE451 Meeting Notes
 * [Meeting 1 - 25/09/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting---1)
 * [Meeting 2 - 28/09/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting--2)
-* [Back-end Meeting 1 - 26/09/2017](https://github.com/bounswe/bounswe2017group11/wiki/Back-End-Team-Meeting-1(
+* [Back-end Meeting 1 - 26/09/2017](https://github.com/bounswe/bounswe2017group11/wiki/Back-End-Team-Meeting-1)
 
 ## Group Members
 * [Hilal Benzer](https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
