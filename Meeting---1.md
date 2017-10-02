@@ -13,7 +13,7 @@ Computer Engineering Lounge
 * [Ezgi Yücetürk](https://github.com/otugen)
 * [Hilal Benzer](https://github.com/Hilal-Benzer)
 * [Kaan Uzdoğan](https://github.com/kuzogan)
-* [Melike Ermiş]
+* [Melike Ermiş](https://github.com/ptpam)
 
 # Agenda
 * New group members will introduce themselves and group members get a chance to know each other. 
