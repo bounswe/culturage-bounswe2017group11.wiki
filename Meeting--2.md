@@ -13,7 +13,7 @@ Computer Engineering Building - A2
 * [Ezgi Yücetürk](https://github.com/otugen)
 * [Hilal Benzer](https://github.com/Hilal-Benzer)
 * [Kaan Uzdoğan](https://github.com/kuzogan)
-* [Melike Ermiş]
+* [Melike Ermiş](https://github.com/ptpam)
 * [Halil Kalkan](https://github.com/halilkalkan)
 
 # Agenda
