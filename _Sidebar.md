@@ -42,3 +42,4 @@
 * [Abdullatif Köksal](https://github.com/bounswe/bounswe2017group11/wiki/Abdullatif-Koksal)
 * [Barın Özmen](https://github.com/bounswe/bounswe2017group11/wiki/Bar%C4%B1n-%C3%96zmen)
 * [Kaan Uzdogan](https://github.com/bounswe/bounswe2017group11/wiki/Kaan-Uzdogan)
+* [Melike Ermiş](https://github.com/bounswe/bounswe2017group11/wiki/Melike-Ermis)
