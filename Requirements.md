@@ -38,15 +38,10 @@
         * 1.1.3.2.2 Admins/Moderators shall be able to delete the heritage items and annotations.     
        
     * 1.1.4 Search Requirements
-      * 1.1.4.1 Users shall be able to search heritage items with their names.  
-      * 1.1.4.2 Users shall be able to search heritage items with their annotations.  
-      * 1.1.4.3 Users shall be able to search heritage items with their creation dates.  
-      * 1.1.4.4 Users shall be able to search heritage items with tags.  
-      * 1.1.4.5 Users shall be able to search heritage items with their context.  
-      * 1.1.4.6 Users shall be able to search heritage items with their description.
-      * 1.1.4.7 Users shall be able to search heritage items with their creators' usernames. 
-      * 1.1.4.8 Users shall be able to search heritage items with their real historical date.
-      * 1.1.4.9 Users shall be able to search heritage items with their location.
+      * 1.1.4.1 Users shall be able to search heritage items with their names, annotations, dates, and tags.  
+      * 1.1.4.2 Users shall be able to search heritage items with their context and description.  
+      * 1.1.4.3 Users shall be able to search heritage items with their creators' usernames. 
+      * 1.1.4.4 Users shall be able to search heritage items with their real historical date and location.
 
     * 1.1.5 Homepage Requirements
         * 1.1.5.1 User should be able to see relevant heritage items in home page and if he/she is registered he/she should be able to add new items in homepage. 
@@ -55,6 +50,11 @@
         * 1.1.5.4 Hot topics: User should be able to see newly added heritage items in this area.
         * 1.1.5.5 Recommended items: User should be able to see heritage items' recommendations. It shows the similar items based on search made by the user.
 
+    * 1.1.6 Timeline Requirements
+        * 1.1.6.1 Start-end time should be in the timeline.
+        * 1.1.6.2 Location of the heritage item should be in the timeline. 
+        * 1.1.6.3 Several names for heritage item should be in the timeline. 
+        
     * 1.2 System Requirements 
       * 1.2.1 Heritage Items Requirements
         * 1.2.1.1 Mandatory Requirements
