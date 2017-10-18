@@ -12,7 +12,7 @@ Computer Engineering Building - A2
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Ezgi Yücetürk](https://github.com/otugen)
 * [Hilal Benzer](https://github.com/hilalbenzer)
-* [Kaan Uzdoğan](https://github.com/kuzogan)
+* [Kaan Uzdoğan](https://github.com/kuzdogan)
 * [Melike Ermiş](https://github.com/ptpam)
 * [Halil Kalkan](https://github.com/halilkalkan)
 
