@@ -11,7 +11,7 @@ Computer Engineering Building - Student Lounge
 * [Rıza Özçelik](https://github.com/rizaozcelik)
 * [Mustafa Enes Çakır](https://github.com/EnesCakir)
 * [Ezgi Yücetürk](https://github.com/otugen)
-* [Kaan Uzdoğan](https://github.com/kuzogan)
+* [Kaan Uzdoğan](https://github.com/kuzdogan)
 * [Halil Kalkan](https://github.com/halilkalkan)
 
 # Agenda
