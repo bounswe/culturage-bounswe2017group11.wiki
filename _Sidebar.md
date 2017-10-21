@@ -33,6 +33,7 @@
 * [Back-end Meeting 1 - 26/09/2017](https://github.com/bounswe/bounswe2017group11/wiki/Back-End-Team-Meeting-1)
 * [Meeting 3 - 12/10/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-3)
 * [Front-end Meeting 1 - 18/10/2017](https://github.com/bounswe/bounswe2017group11/wiki/Front-End-Team-Meeting-1)
+* [Meeting 4 - 19/10/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-4%5BCMPE-451%5D)
 
 ## Group Members
 * [Hilal Benzer](https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
