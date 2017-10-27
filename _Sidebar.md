@@ -12,6 +12,9 @@
 * [Sequence Diagram](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2017group11/wiki/Project-Plan)
 * [Test Cases](https://github.com/bounswe/bounswe2017group11/wiki/Testcase)
+## Milestone Reports
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2017group11/blob/master/resources/milestone1_Report.pdf)
+
 ## Assignments
 * [Research on TensorFlow API](https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
 
