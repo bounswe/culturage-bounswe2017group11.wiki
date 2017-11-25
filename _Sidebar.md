@@ -39,6 +39,7 @@
 * [Meeting 4 - 19/10/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting--4)
 * [Meeting 5 - 02/11/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting--5)
 * [Meeting 6 - 09/11/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting-6-----09-11-2017)
+* [Meeting 7 - 23/11/2017](https://github.com/bounswe/bounswe2017group11/wiki/Meeting--7)
 
 ## Group Members
 * [Hilal Benzer](https://github.com/bounswe/bounswe2017group11/wiki/Hilal-Benzer)
