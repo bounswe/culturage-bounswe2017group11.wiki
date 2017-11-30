@@ -28,4 +28,4 @@ Computer Engineering Building
 * Profile page edit to be implemented - Halil, Due 03/11/17 23:59
 * Recommended items shall be hidden if user is not logged in - Hilal, Due 03/11/17 23:59
 * Arrange the navbar according to the token, Hilal, Due 03/11/17 23:59
-* A guest user and its token shall be returnd when not logged in - Not assigned yet, Due 03/11/17 23:59
+* A guest user and its token shall be returned when not logged in - Not assigned yet, Due 03/11/17 23:59
