@@ -1,1 +1,3 @@
-You can view our project plan with Gantt Chart [here](https://app.smartsheet.com/b/publish?EQBCT=b48d47a326ba4f60af31b7bc3a9fac5a).
+You can view our project plan with Project Plan [here](https://docs.google.com/spreadsheets/d/13nZEg-GEj95xuD4LvNNHl2jlvJ5DAD_0--ykmokWALE/edit?usp=sharing)
+
+
