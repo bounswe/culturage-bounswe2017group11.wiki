@@ -15,6 +15,8 @@
 ## Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group11/blob/master/resources/milestone1_Report.pdf)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2017group11/blob/master/resources/milestone-2-report.pdf)
+* [Final Report](https://github.com/bounswe/bounswe2017group11/blob/master/resources/final-report.pdf)
+* [Test Case Results](https://github.com/bounswe/bounswe2017group11/blob/master/resources/test_case_results.pdf)
 
 ## Assignments
 * [Research on TensorFlow API](https://github.com/bounswe/bounswe2017group11/wiki/Research-on-TensorFlow-API)
